@@ -1,0 +1,2933 @@
+{
+  "source": "Философия_біріктірілген_сұрақтар.docx",
+  "description": "Неправильные варианты, которых нет в DOCX. Правильный ответ взят из DOCX без изменений.",
+  "questions_count": 75,
+  "options_count": 300,
+  "questions": [
+    {
+      "id": 194,
+      "question": "Әмбебап құндылықтар, оның табиғаты мен адам өмірінде көрінісі мен қызметтерін, адамдардың жеке және ұжымдық мінез-құлықтарын зерттейтін гуманитарлық пәндер жүйесі",
+      "sourceAnswer": {
+        "id": "194-1",
+        "text": "Рух туралы ғылымдар",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "194-2",
+          "text": "Табиғат туралы ғылымдар",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "194-3",
+          "text": "Техника туралы ғылымдар",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "194-4",
+          "text": "Жер туралы ғылымдар",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "194-5",
+          "text": "Формалды ғылымдар",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 195,
+      "question": "Адамзат іс-әрекетін негізгі жақтарында: пәндік, мақсаттық, процессуалдық және нәтижелік түрде зерттейтін көп түрлі ғылыми пәндер",
+      "sourceAnswer": {
+        "id": "195-1",
+        "text": "Мәдениет туралы ғылымдар",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "195-2",
+          "text": "Табиғат туралы ғылымдар",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "195-3",
+          "text": "Ғарыш туралы ғылымдар",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "195-4",
+          "text": "Жер туралы ғылымдар",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "195-5",
+          "text": "Формалды ғылымдар",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 281,
+      "question": "Канттың «Мен нені біле аламын? Мен не істеуім керек? Мен неге үміттене аламын?» деген әйгілі сұрақтарының мәні неде",
+      "sourceAnswer": {
+        "id": "281-1",
+        "text": "адам деген не",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "281-2",
+          "text": "Құдай деген не",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "281-3",
+          "text": "ақиқат деген не",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "281-4",
+          "text": "табиғат деген не",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "281-5",
+          "text": "сұлулық деген не",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 282,
+      "question": "Ақыл мен ғылымның негізінде қоғам мен табиғаттың өзара әрекеттесу процесін анықтау үшін В.И. Вернадский ұсынған ұғым",
+      "sourceAnswer": {
+        "id": "282-1",
+        "text": "ноосфера",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "282-2",
+          "text": "биосфера",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "282-3",
+          "text": "техносфера",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "282-4",
+          "text": "социосфера",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "282-5",
+          "text": "пассионарлық",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 283,
+      "question": "Ақыл-ойды танымның негізі деп танитын философиялық бағыт",
+      "sourceAnswer": {
+        "id": "283-1",
+        "text": "Рационализм",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "283-2",
+          "text": "Эмпиризм",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "283-3",
+          "text": "Сенсуализм",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "283-4",
+          "text": "Иррационализм",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "283-5",
+          "text": "Мистицизм",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 284,
+      "question": "Араб халифатындағы әйгілі «Даналық үйі» орналасқан қала",
+      "sourceAnswer": {
+        "id": "284-1",
+        "text": "Бағдат",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "284-2",
+          "text": "Дамаск",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "284-3",
+          "text": "Мекке",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "284-4",
+          "text": "Кордова",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "284-5",
+          "text": "Самарқанд",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 285,
+      "question": "Бадендік неокантшылдық мектебінің өкілі",
+      "sourceAnswer": {
+        "id": "285-1",
+        "text": "В. Виндельбандт",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "285-2",
+          "text": "Г. Коген",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "285-3",
+          "text": "П. Наторп",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "285-4",
+          "text": "Э. Кассирер",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "285-5",
+          "text": "В. Дильтей",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 286,
+      "question": "Гносеологияның негізгі категорияларына мыналар жатпайды",
+      "sourceAnswer": {
+        "id": "286-1",
+        "text": "Бейболмыс",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "286-2",
+          "text": "Таным",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "286-3",
+          "text": "Ақиқат",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "286-4",
+          "text": "Білім",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "286-5",
+          "text": "Практика",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 287,
+      "question": "Ғылым мен дінді біріктірген философиялық бағыт",
+      "sourceAnswer": {
+        "id": "287-1",
+        "text": "деизм",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "287-2",
+          "text": "атеизм",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "287-3",
+          "text": "скептицизм",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "287-4",
+          "text": "позитивизм",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "287-5",
+          "text": "материализм",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 288,
+      "question": "Ғылым тарихын әртүрлі ғылыми қауымдастықтар арасындағы бәсекелестік күресінің эпизодтарының кезектесуі ретінде ұсынған американдық философ",
+      "sourceAnswer": {
+        "id": "288-1",
+        "text": "Т. Кун",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "288-2",
+          "text": "К. Поппер",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "288-3",
+          "text": "И. Лакатос",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "288-4",
+          "text": "М. Полани",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "288-5",
+          "text": "Ч. Пирс",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 289,
+      "question": "«Ғылымдардың жіктелуі туралы сөз» еңбегінің авторы",
+      "sourceAnswer": {
+        "id": "289-1",
+        "text": "Әл-Фараби",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "289-2",
+          "text": "Әл-Ғазали",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "289-3",
+          "text": "Ибн Рушд",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "289-4",
+          "text": "Әл-Бируни",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "289-5",
+          "text": "Ибн Халдун",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 290,
+      "question": "Ғылымды жалпы парадигмамен біріктірілген қауымдастық деп анықтаған ХХ ғасыр философы",
+      "sourceAnswer": {
+        "id": "290-1",
+        "text": "Т. Кун",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "290-2",
+          "text": "К. Поппер",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "290-3",
+          "text": "Б. Рассел",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "290-4",
+          "text": "Р. Карнап",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "290-5",
+          "text": "Г. Башляр",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 291,
+      "question": "Ғылыми білімнің ақиқаты көрініс табады",
+      "sourceAnswer": {
+        "id": "291-1",
+        "text": "ғылыми білім қоршаған шындықты объективті түрде бейнелейді",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "291-2",
+          "text": "ғылыми білім көпшіліктің пікіріне сәйкес келеді",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "291-3",
+          "text": "ғылыми білім зерттеушінің жеке сенімін білдіреді",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "291-4",
+          "text": "ғылыми білім беделді ғалымның сөзіне сүйенеді",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "291-5",
+          "text": "ғылыми білім қалыптасқан дәстүрді өзгеріссіз сақтайды",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 292,
+      "question": "Ғылыми зерттеу басталады",
+      "sourceAnswer": {
+        "id": "292-1",
+        "text": "идеядан",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "292-2",
+          "text": "қорытындыдан",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "292-3",
+          "text": "жарияланымнан",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "292-4",
+          "text": "заңнан",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "292-5",
+          "text": "теориядан",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": true,
+      "reviewReason": "Ответ источника неоднозначен: началом исследования часто называют и научную проблему. Этот вариант намеренно не добавлен.",
+      "documentNote": null
+    },
+    {
+      "id": 293,
+      "question": "Ғылыми ойдың даму бағыты",
+      "sourceAnswer": {
+        "id": "293-1",
+        "text": "концепция",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "293-2",
+          "text": "факт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "293-3",
+          "text": "болжам",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "293-4",
+          "text": "термин",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "293-5",
+          "text": "аксиома",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": true,
+      "reviewReason": "Формулировка и ответ источника слишком общие: под описание подходят и другие понятия, например парадигма.",
+      "documentNote": null
+    },
+    {
+      "id": 294,
+      "question": "«Ғылыми революциялардың құрылымы» кітабының авторы",
+      "sourceAnswer": {
+        "id": "294-1",
+        "text": "Т. Кун",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "294-2",
+          "text": "К. Поппер",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "294-3",
+          "text": "И. Лакатос",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "294-4",
+          "text": "П. Фейерабенд",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "294-5",
+          "text": "С. Тулмин",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 295,
+      "question": "Ғылыми таным теориясы аталады",
+      "sourceAnswer": {
+        "id": "295-1",
+        "text": "эпистемология",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "295-2",
+          "text": "онтология",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "295-3",
+          "text": "аксиология",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "295-4",
+          "text": "антропология",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "295-5",
+          "text": "этика",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": true,
+      "reviewReason": "Вопросы № 295 и 296 почти одинаковы, но ответы в источнике разные: эпистемология и гносеология.",
+      "documentNote": null
+    },
+    {
+      "id": 296,
+      "question": "Ғылыми таным теориясы",
+      "sourceAnswer": {
+        "id": "296-1",
+        "text": "гносеология",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "296-2",
+          "text": "онтология",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "296-3",
+          "text": "аксиология",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "296-4",
+          "text": "антропология",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "296-5",
+          "text": "эстетика",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": true,
+      "reviewReason": "Вопросы № 295 и 296 почти одинаковы, но ответы в источнике разные: эпистемология и гносеология.",
+      "documentNote": null
+    },
+    {
+      "id": 297,
+      "question": "Ғылыми танымның ақырғы нәтижесі",
+      "sourceAnswer": {
+        "id": "297-1",
+        "text": "теория",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "297-2",
+          "text": "гипотеза",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "297-3",
+          "text": "факт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "297-4",
+          "text": "мәселе",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "297-5",
+          "text": "бақылау",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 298,
+      "question": "Ғылыми теорияның тұжырымдары",
+      "sourceAnswer": {
+        "id": "298-1",
+        "text": "нақты объектілерге қатысты",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "298-2",
+          "text": "жеке пікірлерге қатысты",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "298-3",
+          "text": "діни нанымдарға қатысты",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "298-4",
+          "text": "көркем бейнелерге қатысты",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "298-5",
+          "text": "мифтік кейіпкерлерге қатысты",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": true,
+      "reviewReason": "Ответ источника спорный: положения теории часто относят к идеализированным, а не к конкретным объектам.",
+      "documentNote": null
+    },
+    {
+      "id": 299,
+      "question": "Ғылыми-зерттеу бағдарламаларының теориясы мен әдістемесінің авторы",
+      "sourceAnswer": {
+        "id": "299-1",
+        "text": "И. Лакатос",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "299-2",
+          "text": "К. Поппер",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "299-3",
+          "text": "Т. Кун",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "299-4",
+          "text": "П. Фейерабенд",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "299-5",
+          "text": "Дж. Холтон",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 300,
+      "question": "Д. Дидро, Гельвеций, А. Құнанбаев, Ы. Алтынсарин сияқты философтардың көзқарастарына ортақ нәрсе",
+      "sourceAnswer": {
+        "id": "300-1",
+        "text": "парасатты өмір идеясы, білімді тарату",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "300-2",
+          "text": "аскетизм идеясы, дүниеден безу",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "300-3",
+          "text": "фатализм идеясы, тағдырға мойынсұну",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "300-4",
+          "text": "ғылымды жоққа шығару, мифке оралу",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "300-5",
+          "text": "күшке табыну идеясы, билікке ұмтылу",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 301,
+      "question": "«Дәрігерлік ғылымның ережелері» авторы",
+      "sourceAnswer": {
+        "id": "301-1",
+        "text": "Ибн-Сина",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "301-2",
+          "text": "Әр-Рази",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "301-3",
+          "text": "Әл-Бируни",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "301-4",
+          "text": "Әл-Фараби",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "301-5",
+          "text": "Гиппократ",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 302,
+      "question": "Дүниетанымның ең ертедегі тарихи түрі",
+      "sourceAnswer": {
+        "id": "302-1",
+        "text": "миф",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "302-2",
+          "text": "дін",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "302-3",
+          "text": "философия",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "302-4",
+          "text": "ғылым",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "302-5",
+          "text": "идеология",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 303,
+      "question": "Дүниетанымның соңғы тарихи түрі",
+      "sourceAnswer": {
+        "id": "303-1",
+        "text": "философия",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "303-2",
+          "text": "миф",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "303-3",
+          "text": "дін",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "303-4",
+          "text": "анимизм",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "303-5",
+          "text": "тотемизм",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 304,
+      "question": "Ежелгі өркениеттердегі ғылым атауы",
+      "sourceAnswer": {
+        "id": "304-1",
+        "text": "протоғылым",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "304-2",
+          "text": "техноғылым",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "304-3",
+          "text": "псевдоғылым",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "304-4",
+          "text": "метағылым",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "304-5",
+          "text": "классикалық ғылым",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 305,
+      "question": "Жаңа дәуір философиясындағы білімге кедергі келтіретін кедергілер туралы ілімді («ақыл-ойдың елестерін») ұсынған ойшыл",
+      "sourceAnswer": {
+        "id": "305-1",
+        "text": "Ф. Бэкон",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "305-2",
+          "text": "Р. Декарт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "305-3",
+          "text": "Д. Локк",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "305-4",
+          "text": "Т. Гоббс",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "305-5",
+          "text": "Б. Спиноза",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 306,
+      "question": "Жаңа дәуір философиясындағы ғылыми методологияның негізін салушы",
+      "sourceAnswer": {
+        "id": "306-1",
+        "text": "Ф. Бэкон",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "306-2",
+          "text": "Б. Паскаль",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "306-3",
+          "text": "Д. Юм",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "306-4",
+          "text": "Г. Лейбниц",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "306-5",
+          "text": "Дж. Беркли",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 307,
+      "question": "Жаңа дәуір философиясындағы сенсуалист ойшыл",
+      "sourceAnswer": {
+        "id": "307-1",
+        "text": "Д. Локк",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "307-2",
+          "text": "Р. Декарт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "307-3",
+          "text": "Б. Спиноза",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "307-4",
+          "text": "Г. Лейбниц",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "307-5",
+          "text": "Н. Мальбранш",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 308,
+      "question": "Жаңа дәуір философиясындағы танымның дедуктивті әдісін жасаушы",
+      "sourceAnswer": {
+        "id": "308-1",
+        "text": "Р. Декарт",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "308-2",
+          "text": "Ф. Бэкон",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "308-3",
+          "text": "Д. Локк",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "308-4",
+          "text": "Дж. Беркли",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "308-5",
+          "text": "Д. Юм",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 309,
+      "question": "Жаңа дәуір философиясының ойшылдарына жатпайтыны",
+      "sourceAnswer": {
+        "id": "309-1",
+        "text": "У.Оккам",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "309-2",
+          "text": "Р.Декарт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "309-3",
+          "text": "Б.Спиноза",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "309-4",
+          "text": "Д.Локк",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "309-5",
+          "text": "Ф.Бэкон",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 310,
+      "question": "Жаңа дәуірдегі эмпиризм философиясын жақтаушылар танымның жетекші әдісі ретінде санайды",
+      "sourceAnswer": {
+        "id": "310-1",
+        "text": "индукция",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "310-2",
+          "text": "дедукция",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "310-3",
+          "text": "интуиция",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "310-4",
+          "text": "аксиоматизация",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "310-5",
+          "text": "диалектика",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 311,
+      "question": "Жаңа заман философиясында «Әдіс туралы пайымдаулар» еңбегінің авторы",
+      "sourceAnswer": {
+        "id": "311-1",
+        "text": "Р. Декарт",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "311-2",
+          "text": "Ф. Бэкон",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "311-3",
+          "text": "Б. Спиноза",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "311-4",
+          "text": "Г. Лейбниц",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "311-5",
+          "text": "Т. Гоббс",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 312,
+      "question": "Жаңа заман философиясындағы «Жаңа Органон» еңбегінің авторы",
+      "sourceAnswer": {
+        "id": "312-1",
+        "text": "Ф. Бэкон",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "312-2",
+          "text": "Р. Декарт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "312-3",
+          "text": "Г. Галилей",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "312-4",
+          "text": "И. Ньютон",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "312-5",
+          "text": "Д. Локк",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 313,
+      "question": "Жаңа заман философиясындағы эмпиризм философиясының негізін салушы",
+      "sourceAnswer": {
+        "id": "313-1",
+        "text": "Ф. Бэкон",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "313-2",
+          "text": "Р. Декарт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "313-3",
+          "text": "Б. Спиноза",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "313-4",
+          "text": "Г. Лейбниц",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "313-5",
+          "text": "Н. Мальбранш",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 314,
+      "question": "Жердің Күнді айналуын алғаш ұсынған араб ойшылы",
+      "sourceAnswer": {
+        "id": "314-1",
+        "text": "Әл-Бируни",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "314-2",
+          "text": "Әл-Фараби",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "314-3",
+          "text": "Әл-Кинди",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "314-4",
+          "text": "Ибн Рушд",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "314-5",
+          "text": "Әл-Ғазали",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": true,
+      "reviewReason": null,
+      "documentNote": "❌ ҚАТЕ / ҚАЙШЫЛЫҚ Әл-Бируни араб емес (Хорезмнен шыққан ғалым). Жердің Күнді айналуын одан бұрын Аристарх Самосский ұсынған; Бируни бұл мүмкіндікті талқылаған."
+    },
+    {
+      "id": 315,
+      "question": "Жоғары мәдени құндылық ретіндегі ғылыми таным туралы түсініктер тән",
+      "sourceAnswer": {
+        "id": "315-1",
+        "text": "сциентизмге",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "315-2",
+          "text": "антисциентизмге",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "315-3",
+          "text": "агностицизмге",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "315-4",
+          "text": "скептицизмге",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "315-5",
+          "text": "мистицизмге",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 316,
+      "question": "Заттың немесе құбылыстың бастапқы сезімдік бейнесі қалай аталады",
+      "sourceAnswer": {
+        "id": "316-1",
+        "text": "түйсік",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "316-2",
+          "text": "ұғым",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "316-3",
+          "text": "пайымдау",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "316-4",
+          "text": "елестету",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "316-5",
+          "text": "ой қорыту",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 317,
+      "question": "Қазіргі заманғы ғылымды сипаттайтын",
+      "sourceAnswer": {
+        "id": "317-1",
+        "text": "зерттелетін құбылыстарды тұтастай және жан-жақты қамтуға ұмтылу",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "317-2",
+          "text": "зерттелетін құбылыстарды тек механика заңдарымен түсіндіру",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "317-3",
+          "text": "зерттеушінің құбылысқа ықпалын толық жоққа шығару",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "317-4",
+          "text": "зерттелетін құбылыстарды діни мәтіндер арқылы негіздеу",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "317-5",
+          "text": "ғылым салаларын бір-бірінен мүлде оқшаулауға ұмтылу",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 318,
+      "question": "Л.Н. Гумилевтің әлеуметтік-философиялық концепциясында адам қызметінде көрініс беретін ерекше табиғи-рухани энергия",
+      "sourceAnswer": {
+        "id": "318-1",
+        "text": "пассионарлық",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "318-2",
+          "text": "ноосфера",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "318-3",
+          "text": "харизма",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "318-4",
+          "text": "либидо",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "318-5",
+          "text": "менталитет",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 319,
+      "question": "Логикалық позитивизмді жақтаушылардың пікірінше танымның негізгі принциптерінің бірі",
+      "sourceAnswer": {
+        "id": "319-1",
+        "text": "интерпретация",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "319-2",
+          "text": "интуиция",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "319-3",
+          "text": "фальсификация",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "319-4",
+          "text": "интроспекция",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "319-5",
+          "text": "медитация",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": true,
+      "reviewReason": null,
+      "documentNote": "❌ ҚАТЕ / ҚАЙШЫЛЫҚ Логикалық позитивизмнің негізгі принципі — верификация (тексерілу). Нұсқаларда ол болмаса, оқытушыдан нақтылаңыз."
+    },
+    {
+      "id": 320,
+      "question": "«Манас» жырын алғаш ғылыми негізде жазған автор",
+      "sourceAnswer": {
+        "id": "320-1",
+        "text": "Ш. Уалиханов",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "320-2",
+          "text": "Ы. Алтынсарин",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "320-3",
+          "text": "М. Әуезов",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "320-4",
+          "text": "В. Радлов",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "320-5",
+          "text": "Ә. Марғұлан",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 321,
+      "question": "Марбургтік неокантшылдық мектебінің өкілі",
+      "sourceAnswer": {
+        "id": "321-1",
+        "text": "Г. Коген",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "321-2",
+          "text": "В. Виндельбандт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "321-3",
+          "text": "Г. Риккерт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "321-4",
+          "text": "М. Вебер",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "321-5",
+          "text": "В. Дильтей",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 322,
+      "question": "Марксизм философиясы қолданған Гегель философиясының маңызды элементі",
+      "sourceAnswer": {
+        "id": "322-1",
+        "text": "диалектикалық әдіс",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "322-2",
+          "text": "абсолюттік идея",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "322-3",
+          "text": "объективтік идеализм",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "322-4",
+          "text": "абсолюттік рух",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "322-5",
+          "text": "априорлық білім",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 323,
+      "question": "Математикалық логиканың көмегімен жаратылыстану білімінің құрылымын талдауды ұсынған логикалық позитивизм өкілі",
+      "sourceAnswer": {
+        "id": "323-1",
+        "text": "Л. Витгенштейн",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "323-2",
+          "text": "М. Хайдеггер",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "323-3",
+          "text": "А. Бергсон",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "323-4",
+          "text": "К. Ясперс",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "323-5",
+          "text": "Г. Гадамер",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": true,
+      "reviewReason": null,
+      "documentNote": "❓ КҮМӘНДІ Бұл бағдарламамен әсіресе Р. Карнап танымал; Витгенштейн логикалық позитивистерге ықпал еткенімен, үйірменің мүшесі болмаған."
+    },
+    {
+      "id": 324,
+      "question": "Неокантшылдық Баден мектебі ерекше көңіл бөлді",
+      "sourceAnswer": {
+        "id": "324-1",
+        "text": "гуманитарлық білімнің құндылық аспектілері",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "324-2",
+          "text": "математикалық білімнің логикалық негіздері",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "324-3",
+          "text": "табиғи тілдің семантикалық құрылымы",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "324-4",
+          "text": "жаратылыстанудың эксперименттік әдістері",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "324-5",
+          "text": "бейсаналық үдерістердің психологиялық табиғаты",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 325,
+      "question": "Неокантшылдықтағы Марбургтік мектебі ерекше көңіл бөлген",
+      "sourceAnswer": {
+        "id": "325-1",
+        "text": "математика",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "325-2",
+          "text": "тарих",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "325-3",
+          "text": "биология",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "325-4",
+          "text": "теология",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "325-5",
+          "text": "экономика",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 326,
+      "question": "Пантеизм дегеніміз",
+      "sourceAnswer": {
+        "id": "326-1",
+        "text": "Құдайдың әлеммен бірігіп кеткендігі туралы ілім",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "326-2",
+          "text": "Құдайдың болмысын толық жоққа шығаратын ілім",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "326-3",
+          "text": "Құдайдың әлемді жаратып, оған араласпайтындығы туралы ілім",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "326-4",
+          "text": "Көптеген құдайлардың бар екендігі туралы ілім",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "326-5",
+          "text": "Құдайды танып-білудің мүмкін еместігі туралы ілім",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 327,
+      "question": "Позитивизмнің негізін салушы",
+      "sourceAnswer": {
+        "id": "327-1",
+        "text": "О. Конт",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "327-2",
+          "text": "Э. Мах",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "327-3",
+          "text": "Г. Спенсер",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "327-4",
+          "text": "Л. Фейербах",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "327-5",
+          "text": "А. Шопенгауэр",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 328,
+      "question": "«Субстанция – өз өзінің себебі», сондықтан субстанция біреу ғана деп тұжырымдаған ойшыл",
+      "sourceAnswer": {
+        "id": "328-1",
+        "text": "Б.Спиноза",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "328-2",
+          "text": "Р.Декарт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "328-3",
+          "text": "Г.Лейбниц",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "328-4",
+          "text": "Д.Локк",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "328-5",
+          "text": "Т.Гоббс",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 329,
+      "question": "Т. Кунның ғылым концепциясындағы ғылыми қызметтің белгілі бір моделін білдіретін термин",
+      "sourceAnswer": {
+        "id": "329-1",
+        "text": "парадигма",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "329-2",
+          "text": "гипотеза",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "329-3",
+          "text": "фальсификация",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "329-4",
+          "text": "верификация",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "329-5",
+          "text": "аномалия",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 330,
+      "question": "Т.Кунның пікірінше, жаңа парадигманың пайда болуы ғылымның дамуындағы дәл осы кезеңді білдіреді",
+      "sourceAnswer": {
+        "id": "330-1",
+        "text": "ғылыми революция",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "330-2",
+          "text": "қалыпты ғылым",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "330-3",
+          "text": "парадигмаға дейінгі кезең",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "330-4",
+          "text": "ғылыми дағдарыс",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "330-5",
+          "text": "аномалиялардың жинақталуы",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 331,
+      "question": "Табиғаттағы өзін-өзі ұйымдастыру процестерін зерттейтін пәнаралық ғылым саласы",
+      "sourceAnswer": {
+        "id": "331-1",
+        "text": "синергетика",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "331-2",
+          "text": "кибернетика",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "331-3",
+          "text": "генетика",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "331-4",
+          "text": "герменевтика",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "331-5",
+          "text": "семиотика",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 332,
+      "question": "Теориялық болжамдарға жататын",
+      "sourceAnswer": {
+        "id": "332-1",
+        "text": "Пифагор теориясы",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "332-2",
+          "text": "температураны өлшеу",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "332-3",
+          "text": "өсімдіктерді сипаттау",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "332-4",
+          "text": "аспан денелерін бақылау",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "332-5",
+          "text": "зертханалық тәжірибе",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": true,
+      "reviewReason": null,
+      "documentNote": "❓ КҮМӘНДІ Сұрақ толық емес, мағынасы түсініксіз."
+    },
+    {
+      "id": 333,
+      "question": "«Тәубеге келу» шығармасының авторы",
+      "sourceAnswer": {
+        "id": "333-1",
+        "text": "Августин Блаженный",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "333-2",
+          "text": "Фома Аквинский",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "333-3",
+          "text": "Ансельм Кентерберийский",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "333-4",
+          "text": "Пьер Абеляр",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "333-5",
+          "text": "Боэций",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 334,
+      "question": "Ф. Бэкон адам санасын салыстырды",
+      "sourceAnswer": {
+        "id": "334-1",
+        "text": "бұрмаланатын айна арқылы",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "334-2",
+          "text": "таза тақта арқылы",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "334-3",
+          "text": "сағат тетігі арқылы",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "334-4",
+          "text": "ағып жатқан өзен арқылы",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "334-5",
+          "text": "жанып тұрған шырақ арқылы",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 335,
+      "question": "Ф. Бэкон бойынша білімдегі фактілерді жинау жолы",
+      "sourceAnswer": {
+        "id": "335-1",
+        "text": "«құмырсқа жолы»",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "335-2",
+          "text": "«өрмекші жолы»",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "335-3",
+          "text": "«араның жолы»",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "335-4",
+          "text": "«көбелек жолы»",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "335-5",
+          "text": "«бүркіт жолы»",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 336,
+      "question": "Ф. Бэкон бойынша білімді таза ақылдан алу тәсілі",
+      "sourceAnswer": {
+        "id": "336-1",
+        "text": "«өрмекші жолы»",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "336-2",
+          "text": "«құмырсқа жолы»",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "336-3",
+          "text": "«араның жолы»",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "336-4",
+          "text": "«көбелек жолы»",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "336-5",
+          "text": "«бүркіт жолы»",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 337,
+      "question": "Ф. Бэкон ғылыми танымның ең қиын жолы",
+      "sourceAnswer": {
+        "id": "337-1",
+        "text": "«араның жолы»",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "337-2",
+          "text": "«құмырсқа жолы»",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "337-3",
+          "text": "«өрмекші жолы»",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "337-4",
+          "text": "«көбелек жолы»",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "337-5",
+          "text": "«бүркіт жолы»",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 338,
+      "question": "Фаллибилизм идеясы авторы",
+      "sourceAnswer": {
+        "id": "338-1",
+        "text": "К. Поппер",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "338-2",
+          "text": "Т. Кун",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "338-3",
+          "text": "О. Конт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "338-4",
+          "text": "Э. Мах",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "338-5",
+          "text": "Л. Витгенштейн",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": true,
+      "reviewReason": "Ответ источника спорный: термин «фаллибилизм» ввёл Ч. Пирс, К. Поппер развил эту идею. Пирс в варианты не добавлен.",
+      "documentNote": null
+    },
+    {
+      "id": 339,
+      "question": "Философиядағы «табиғат туралы ғылым» және «рух туралы ғылым» дилеммасы пайда болады",
+      "sourceAnswer": {
+        "id": "339-1",
+        "text": "өмір философиясында",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "339-2",
+          "text": "антика философиясында",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "339-3",
+          "text": "ортағасырлық схоластикада",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "339-4",
+          "text": "логикалық позитивизмде",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "339-5",
+          "text": "француз материализмінде",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 340,
+      "question": "Философиялық білімнің саласы ретінде ғылым философиясының пайда болған уақыты",
+      "sourceAnswer": {
+        "id": "340-1",
+        "text": "ХХ ғасыр",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "340-2",
+          "text": "ХV ғасыр",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "340-3",
+          "text": "ХVI ғасыр",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "340-4",
+          "text": "ХVII ғасыр",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "340-5",
+          "text": "ХVIII ғасыр",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": true,
+      "reviewReason": null,
+      "documentNote": "❓ КҮМӘНДІ Ғылым философиясы көбіне XIX ғасырдың ортасынан басталады делінеді (О. Конт); жеке пән ретінде XX ғасырда қалыптасты."
+    },
+    {
+      "id": 341,
+      "question": "Философиялық шығармашылығының «сынға дейінгі» кезеңінде И.Кант, ең алдымен, зерттеген мәселелері",
+      "sourceAnswer": {
+        "id": "341-1",
+        "text": "жаратылыстану",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "341-2",
+          "text": "этика",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "341-3",
+          "text": "эстетика",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "341-4",
+          "text": "саясат",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "341-5",
+          "text": "құқық",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 342,
+      "question": "Философияның таным туралы бөлімінің атауы",
+      "sourceAnswer": {
+        "id": "342-1",
+        "text": "гносеология",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "342-2",
+          "text": "онтология",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "342-3",
+          "text": "аксиология",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "342-4",
+          "text": "этика",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "342-5",
+          "text": "эстетика",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 343,
+      "question": "Шіркеу ықпалынан құтылу процесі",
+      "sourceAnswer": {
+        "id": "343-1",
+        "text": "Секуляризация",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "343-2",
+          "text": "Христиандандыру",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "343-3",
+          "text": "Реставрация",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "343-4",
+          "text": "Канонизация",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "343-5",
+          "text": "Инквизиция",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 344,
+      "question": "Шындықтың белгілі бір саласының заңдылықтары мен маңызды байланыстары туралы тұтас түсінік беретін ғылыми білімді ұйымдастырудың ең жоғары формасы",
+      "sourceAnswer": {
+        "id": "344-1",
+        "text": "теория",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "344-2",
+          "text": "гипотеза",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "344-3",
+          "text": "факт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "344-4",
+          "text": "ұғым",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "344-5",
+          "text": "мәселе",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 345,
+      "question": "Экспериментальды зерттеу идеясы пайда болды",
+      "sourceAnswer": {
+        "id": "345-1",
+        "text": "Жаңа дәуір мәдениетінде",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "345-2",
+          "text": "Антика мәдениетінде",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "345-3",
+          "text": "Алғашқы қауым мәдениетінде",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "345-4",
+          "text": "Ежелгі Мысыр мәдениетінде",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "345-5",
+          "text": "Ежелгі Үнді мәдениетінде",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 346,
+      "question": "Эмпирикалық талдау мына саламен байланысты",
+      "sourceAnswer": {
+        "id": "346-1",
+        "text": "практикалық қызметпен",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "346-2",
+          "text": "діни сеніммен",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "346-3",
+          "text": "мистикалық түйсікпен",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "346-4",
+          "text": "көркем қиялмен",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "346-5",
+          "text": "априорлық ой қорытумен",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 347,
+      "question": "Эмпирикалық теорияның ғылымилығының критерийі ретінде фальсификацияны енгізген",
+      "sourceAnswer": {
+        "id": "347-1",
+        "text": "К. Поппер",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "347-2",
+          "text": "Р. Карнап",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "347-3",
+          "text": "Т. Кун",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "347-4",
+          "text": "М. Шлик",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "347-5",
+          "text": "П. Фейерабенд",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 348,
+      "question": "Эмпириокритицизмнің өкілі",
+      "sourceAnswer": {
+        "id": "348-1",
+        "text": "Э. Maх",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "348-2",
+          "text": "О. Конт",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "348-3",
+          "text": "Г. Спенсер",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "348-4",
+          "text": "Р. Карнап",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "348-5",
+          "text": "В. Дильтей",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 349,
+      "question": "Эпистемологиялық анархизм концепциясының авторы",
+      "sourceAnswer": {
+        "id": "349-1",
+        "text": "П. Фейерабенд",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "349-2",
+          "text": "К. Поппер",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "349-3",
+          "text": "И. Лакатос",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "349-4",
+          "text": "Т. Кун",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "349-5",
+          "text": "М. Полани",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 350,
+      "question": "ХХ ғасыр философиясындағы постпозитивизм философиясының өкілдерінің бірі",
+      "sourceAnswer": {
+        "id": "350-1",
+        "text": "Т. Күн",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "350-2",
+          "text": "Р. Карнап",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "350-3",
+          "text": "М. Шлик",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "350-4",
+          "text": "О. Нейрат",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "350-5",
+          "text": "Э. Мах",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 351,
+      "question": "ХХ ғасыр философиясындағы тілді зерттеген философ",
+      "sourceAnswer": {
+        "id": "351-1",
+        "text": "Л. Витгенштейн",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "351-2",
+          "text": "Ж.-П. Сартр",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "351-3",
+          "text": "А. Камю",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "351-4",
+          "text": "О. Шпенглер",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "351-5",
+          "text": "А. Бергсон",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 352,
+      "question": "ХХ ғасырда ғылыми теориялардың фальсификациялану принципін ұсынған постпозитивизм өкілі",
+      "sourceAnswer": {
+        "id": "352-1",
+        "text": "К. Поппер",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "352-2",
+          "text": "Т. Кун",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "352-3",
+          "text": "П. Фейерабенд",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "352-4",
+          "text": "М. Полани",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "352-5",
+          "text": "С. Тулмин",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    },
+    {
+      "id": 353,
+      "question": "ХХ ғасырдың басындағы позитивизм философиясының идеяларын дамытқан бағыт",
+      "sourceAnswer": {
+        "id": "353-1",
+        "text": "эмпириокритицизм",
+        "correct": true,
+        "generated": false
+      },
+      "generatedOptions": [
+        {
+          "id": "353-2",
+          "text": "экзистенциализм",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "353-3",
+          "text": "неотомизм",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "353-4",
+          "text": "персонализм",
+          "correct": false,
+          "generated": true
+        },
+        {
+          "id": "353-5",
+          "text": "феноменология",
+          "correct": false,
+          "generated": true
+        }
+      ],
+      "needsManualReview": false,
+      "reviewReason": null,
+      "documentNote": null
+    }
+  ]
+}

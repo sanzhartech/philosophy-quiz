@@ -3,14 +3,14 @@
 /* ---------- Texts ---------- */
 const TEXT = {
   ru: {
-    subFacts: (n, s, m, o) => `${n} вопросов: ${s} с одним ответом, ${m} с несколькими, ${o} открытых (в источнике к ним нет вариантов).`,
+    subFacts: (n, s, m, g) => `${n} вопросов: ${s} с одним правильным ответом, ${m} с несколькими. К ${g} вопросам неправильные варианты составлены дополнительно.`,
+    multiHint: 'Выберите все правильные ответы', generatedNote: 'В документе к этому вопросу дан только ответ. Остальные варианты составлены дополнительно.',
     resumeTitle: 'Есть незавершённая попытка', resume: 'Продолжить', at: (i, n) => `вопрос ${i} из ${n}`,
     mode: 'Режим', training: 'Обучение', trainingD: 'Ответ и пояснение сразу после проверки',
     exam: 'Экзамен', examD: 'Результаты только после завершения',
     set: 'Вопросы', setAll: 'Все вопросы', setMistakes: 'Мои ошибки', setFlagged: 'Требуют проверки',
-    setAllD: 'Весь документ', setMistakesD: 'Из прошлых попыток', setFlaggedD: 'Отмечены ❌ или ❓ в источнике',
+    setAllD: 'Весь документ', setMistakesD: 'Из прошлых попыток', setFlaggedD: 'Пометки ❌ и ❓ или спорный ответ',
     count: 'Количество', all: 'Все', order: 'Порядок', random: 'Случайный', sequential: 'По порядку документа',
-    openOn: 'Включить открытые вопросы', openOnD: 'Ответ пишете сами, затем сверяете с источником.',
     start: 'Начать', startN: n => `Начать: ${n} вопр.`, nothing: 'Нет вопросов для этого набора',
     history: 'Прошлые попытки', open: 'Открыть', clear: 'Очистить историю', clearQ: 'Удалить все сохранённые попытки?',
     clearD: 'Список ошибок сохранится. Отменить удаление нельзя.', del: 'Удалить', cancel: 'Отмена',
@@ -18,29 +18,25 @@ const TEXT = {
     q: 'Вопрос', of: 'из', docNo: n => `№ ${n} в документе`, section: 'раздел',
     back: 'Назад', next: 'Следующий', skip: 'Пропустить', check: 'Проверить', finish: 'Завершить', list: 'Список вопросов',
     finishQ: 'Завершить тестирование?', finishD: n => n ? `Без ответа осталось: ${n}. Они будут засчитаны как пропущенные.` : 'Вы ответили на все вопросы.',
-    correct: 'Верно', wrong: 'Неверно', skipped: 'Пропущен', pending: 'Нужна самопроверка',
+    correct: 'Верно', wrong: 'Неверно', skipped: 'Пропущен',
     rightOpt: 'Правильный ответ', yourWrong: 'Ваш ответ, неверно', yourRight: 'Ваш ответ, верно',
     flagged: 'Требует проверки', noteHead: 'Требует проверки. Засчитывается ответ с отметкой ✔ из документа.',
-    openHint: 'Открытый вопрос: напишите ответ', openPh: 'Ваш ответ', showAnswer: 'Показать ответ',
-    sourceAnswer: 'Ответ в документе', yourAnswer: 'Ваш ответ', noText: 'не записан',
-    rate: 'Ваш ответ совпадает по смыслу?', knew: 'Да, верно', missed: 'Нет, неверно',
     results: 'Результаты', total: 'Всего вопросов', nCorrect: 'Правильные', nWrong: 'Неправильные', nSkipped: 'Пропущенные',
-    nPending: 'Ждут самопроверки', time: 'Время', retry: n => `Повторить ошибки (${n})`, again: 'Новый экзамен', download: 'Скачать JSON',
+    time: 'Время', retry: n => `Повторить ошибки (${n})`, again: 'Новый экзамен', download: 'Скачать JSON',
     showAll: 'Показать все правильные ответы', hideAll: 'Свернуть ответы',
-    pendingD: n => `Открытых ответов без оценки: ${n}. Сверьте их с источником; до этого они не входят в правильные.`, goPending: 'Сверить',
     noFlag: (p, n) => `Без вопросов, требующих проверки (их ${n}): ${p}%.`, filterAll: 'Все', empty: 'Здесь пусто',
     light: 'Светлая', dark: 'Тёмная', themeA: 'Сменить тему', langA: 'Қазақ тіліне ауысу', home: 'На главную',
     storage: 'Браузер не разрешает сохранять данные: прогресс пропадёт после закрытия страницы.', close: 'Закрыть',
   },
   kk: {
-    subFacts: (n, s, m, o) => `${n} сұрақ: ${s} бір жауапты, ${m} бірнеше жауапты, ${o} ашық (дереккөзде нұсқалары жоқ).`,
+    subFacts: (n, s, m, g) => `${n} сұрақ: ${s} бір дұрыс жауапты, ${m} бірнеше дұрыс жауапты. ${g} сұраққа қате нұсқалар қосымша құрастырылды.`,
+    multiHint: 'Барлық дұрыс жауапты таңдаңыз', generatedNote: 'Құжатта бұл сұраққа тек жауап берілген. Қалған нұсқалар қосымша құрастырылды.',
     resumeTitle: 'Аяқталмаған әрекет бар', resume: 'Жалғастыру', at: (i, n) => `${n} сұрақтың ${i}-сұрағы`,
     mode: 'Режим', training: 'Оқу', trainingD: 'Жауап пен түсіндірме тексергеннен кейін бірден',
     exam: 'Емтихан', examD: 'Нәтиже тек аяқтағаннан кейін',
     set: 'Сұрақтар', setAll: 'Барлық сұрақ', setMistakes: 'Менің қателерім', setFlagged: 'Тексеруді қажет етеді',
-    setAllD: 'Толық құжат', setMistakesD: 'Алдыңғы әрекеттерден', setFlaggedD: 'Дереккөзде ❌ немесе ❓ белгісі бар',
+    setAllD: 'Толық құжат', setMistakesD: 'Алдыңғы әрекеттерден', setFlaggedD: '❌ және ❓ белгілері немесе даулы жауап',
     count: 'Саны', all: 'Барлығы', order: 'Реті', random: 'Кездейсоқ', sequential: 'Құжаттағы ретімен',
-    openOn: 'Ашық сұрақтарды қосу', openOnD: 'Жауапты өзіңіз жазып, дереккөзбен салыстырасыз.',
     start: 'Бастау', startN: n => `Бастау: ${n} сұрақ`, nothing: 'Бұл жинақта сұрақ жоқ',
     history: 'Алдыңғы әрекеттер', open: 'Ашу', clear: 'Тарихты тазалау', clearQ: 'Барлық сақталған әрекетті жою керек пе?',
     clearD: 'Қателер тізімі сақталады. Жойылғанды қайтару мүмкін емес.', del: 'Жою', cancel: 'Бас тарту',
@@ -48,48 +44,36 @@ const TEXT = {
     q: 'Сұрақ', of: '/', docNo: n => `Құжаттағы № ${n}`, section: 'бөлім',
     back: 'Артқа', next: 'Келесі', skip: 'Өткізіп жіберу', check: 'Тексеру', finish: 'Аяқтау', list: 'Сұрақтар тізімі',
     finishQ: 'Тестілеуді аяқтау керек пе?', finishD: n => n ? `Жауапсыз қалғаны: ${n}. Олар өткізіп жіберілген болып есептеледі.` : 'Барлық сұраққа жауап бердіңіз.',
-    correct: 'Дұрыс', wrong: 'Қате', skipped: 'Өткізілген', pending: 'Өзін-өзі тексеру керек',
+    correct: 'Дұрыс', wrong: 'Қате', skipped: 'Өткізілген',
     rightOpt: 'Дұрыс жауап', yourWrong: 'Сіздің жауабыңыз, қате', yourRight: 'Сіздің жауабыңыз, дұрыс',
     flagged: 'Тексеруді қажет етеді', noteHead: 'Тексеруді қажет етеді. Құжаттағы ✔ белгісі бар жауап есептеледі.',
-    openHint: 'Ашық сұрақ: жауабын жазыңыз', openPh: 'Сіздің жауабыңыз', showAnswer: 'Жауапты көрсету',
-    sourceAnswer: 'Құжаттағы жауап', yourAnswer: 'Сіздің жауабыңыз', noText: 'жазылмаған',
-    rate: 'Жауабыңыз мағынасы бойынша сәйкес келе ме?', knew: 'Иә, дұрыс', missed: 'Жоқ, қате',
     results: 'Нәтижелер', total: 'Барлық сұрақ', nCorrect: 'Дұрыс', nWrong: 'Қате', nSkipped: 'Өткізілген',
-    nPending: 'Тексеруді күтуде', time: 'Уақыт', retry: n => `Қателерді қайталау (${n})`, again: 'Жаңа емтихан', download: 'JSON жүктеу',
+    time: 'Уақыт', retry: n => `Қателерді қайталау (${n})`, again: 'Жаңа емтихан', download: 'JSON жүктеу',
     showAll: 'Барлық дұрыс жауапты көрсету', hideAll: 'Жауаптарды жасыру',
-    pendingD: n => `Бағаланбаған ашық жауап: ${n}. Оларды дереккөзбен салыстырыңыз; оған дейін дұрыс деп есептелмейді.`, goPending: 'Салыстыру',
     noFlag: (p, n) => `Тексеруді қажет ететін сұрақтарсыз (${n}): ${p}%.`, filterAll: 'Барлығы', empty: 'Мұнда ештеңе жоқ',
     light: 'Жарық', dark: 'Қараңғы', themeA: 'Тақырыпты ауыстыру', langA: 'Переключить на русский', home: 'Басты бетке',
     storage: 'Браузер деректерді сақтауға рұқсат бермейді: бет жабылғанда прогресс жоғалады.', close: 'Жабу',
   },
 };
-const MULTI_HINT = 'Бірнеше жауапты таңдаңыз';
 
 /* ---------- Data ---------- */
 const DATA = window.QUIZ_DATA;
 const BY_ID = new Map(DATA.questions.map(q => [q.id, q]));
 
-// The type follows from the data: one lone option means the source gives only the answer.
-function typeOf(q) {
-  if (q.options.length === 1) return 'open';
-  return q.options.filter(o => o.isCorrect).length > 1 ? 'multiple' : 'single';
-}
+// The type follows from the number of correct options, never from the question number.
+const typeOf = q => (q.options.filter(o => o.correct).length > 1 ? 'multiple' : 'single');
+const needsReview = q => !!(q.flag || q.review);
 
 const normalize = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 
-/* Answer: { sel: [optionId], text, done, self }.
-   done: checked in training mode; self: the user's own verdict on an open answer. */
+/* Answer: { sel: [optionId], done, self }.
+   done: checked in training mode; self: verdict kept from attempts made when 75 questions were open. */
 function grade(q, answer, mode) {
   if (!answer || (mode === 'training' && !answer.done)) return 'skipped';
-  if (typeOf(q) === 'open') {
-    if (typeof answer.self === 'boolean') return answer.self ? 'correct' : 'wrong';
-    const text = normalize(answer.text || '');
-    if (text && text === normalize(q.options[0].text)) return 'correct';
-    return text || answer.done ? 'pending' : 'skipped';
-  }
+  if (typeof answer.self === 'boolean') return answer.self ? 'correct' : 'wrong';
   const chosen = new Set(answer.sel || []);
   if (!chosen.size) return 'skipped';
-  return q.options.every(o => o.isCorrect === chosen.has(o.id)) ? 'correct' : 'wrong';
+  return q.options.every(o => o.correct === chosen.has(o.id)) ? 'correct' : 'wrong';
 }
 
 function shuffle(list) {
@@ -111,19 +95,36 @@ function createAttempt(ids, { mode, count = Infinity, order = 'random' }) {
 }
 
 function summarize(attempt) {
-  const s = { total: attempt.items.length, correct: 0, wrong: 0, skipped: 0, pending: 0, flagged: 0 };
+  const s = { total: attempt.items.length, correct: 0, wrong: 0, skipped: 0, flagged: 0 };
   let cleanCorrect = 0;
   for (const { q: id } of attempt.items) {
     const q = BY_ID.get(id);
     const g = grade(q, attempt.answers[id], attempt.mode);
     s[g]++;
-    if (q.flag) s.flagged++;
+    if (needsReview(q)) s.flagged++;
     else if (g === 'correct') cleanCorrect++;
   }
   const pct = (a, b) => (b ? Math.round(a / b * 1000) / 10 : 0);
   s.percent = pct(s.correct, s.total);
   s.percentWithoutFlagged = pct(cleanCorrect, s.total - s.flagged);
   return s;
+}
+
+// Attempts saved before the 75 open questions got options: add the options, keep given verdicts.
+function migrate(attempt) {
+  for (const item of attempt.items) {
+    const q = BY_ID.get(item.q);
+    const missing = q.options.filter(o => !item.o.includes(o.id)).map(o => o.id);
+    if (!missing.length) continue;
+    item.o = shuffle([...item.o, ...missing]);
+    const a = attempt.answers[q.id];
+    if (!a) continue;
+    const text = normalize(a.text || '');
+    const verdict = typeof a.self === 'boolean' ? a.self : (text && text === normalize(q.options[0].text)) || null;
+    if (attempt.finished && verdict !== null) attempt.answers[q.id] = { self: verdict, done: true };
+    else delete attempt.answers[q.id];
+  }
+  return attempt;
 }
 
 /* ---------- Storage ---------- */
@@ -146,9 +147,10 @@ const store = {
 
 let lang = store.get('lang', 'ru');
 let active = store.get('active', null);
-let history = store.get('history', []);
+let history = store.get('history', []).map(migrate);
+if (active) migrate(active);
 let mistakes = new Set(store.get('mistakes', []));
-let setup = store.get('setup', { mode: 'training', set: 'all', count: '20', order: 'random', open: true });
+let setup = store.get('setup', { mode: 'training', set: 'all', count: '20', order: 'random' });
 let view = store.get('view', { name: 'start' });
 let resultFilter = 'all';
 let resultsOpen = false;
@@ -224,8 +226,8 @@ function render() {
 
 /* ---------- Start screen ---------- */
 function poolFor(s) {
-  return DATA.questions.filter(q => (s.set === 'all' || (s.set === 'flagged' ? q.flag : mistakes.has(q.id)))
-    && (s.open || typeOf(q) !== 'open')).map(q => q.id);
+  return DATA.questions.filter(q => (s.set === 'all' || (s.set === 'flagged' ? needsReview(q) : mistakes.has(q.id))))
+    .map(q => q.id);
 }
 
 function begin(ids, options) {
@@ -241,7 +243,7 @@ function begin(ids, options) {
 
 function renderStart() {
   const t = T();
-  const types = { single: 0, multiple: 0, open: 0 };
+  const types = { single: 0, multiple: 0 };
   DATA.questions.forEach(q => types[typeOf(q)]++);
 
   const choice = (name, value, title, desc, disabled) => h('label', { class: 'choice' },
@@ -276,12 +278,9 @@ function renderStart() {
     group(t.set, '',
       choice('set', 'all', t.setAll, t.setAllD),
       choice('set', 'mistakes', `${t.setMistakes} (${mistakes.size})`, t.setMistakesD, !mistakes.size),
-      choice('set', 'flagged', `${t.setFlagged} (${DATA.questions.filter(q => q.flag).length})`, t.setFlaggedD)),
+      choice('set', 'flagged', `${t.setFlagged} (${DATA.questions.filter(needsReview).length})`, t.setFlaggedD)),
     group(t.count, 'small', ['20', '50', '100'].map(n => choice('count', n, n)), allChoice),
     group(t.order, '', choice('order', 'random', t.random), choice('order', 'sequential', t.sequential)),
-    h('label', { class: 'check' },
-      h('input', { type: 'checkbox', checked: setup.open, onchange: e => { setup.open = e.target.checked; store.set('setup', setup); refresh(); } }),
-      h('span', {}, `${t.openOn} (${types.open})`, h('small', {}, t.openOnD))),
     h('div', {}, startBtn));
   refresh();
 
@@ -289,7 +288,8 @@ function renderStart() {
     h('section', { class: 'hero' },
       h('h1', {}, 'PHILOSOPHY QUIZ'),
       h('p', { class: 'sub', lang: 'kk' }, 'Философия және ғылым философиясы'),
-      h('p', { class: 'facts' }, t.subFacts(DATA.questions.length, types.single, types.multiple, types.open)),
+      h('p', { class: 'facts' }, t.subFacts(DATA.questions.length, types.single, types.multiple,
+        DATA.questions.filter(q => q.options.some(o => o.generated)).length)),
       !storageOk && h('p', { class: 'note' }, t.storage)),
     active ? h('section', { class: 'panel resume' },
       h('div', {}, h('h2', {}, t.resumeTitle), h('p', {}, `${t[active.mode]}, ${t.at(active.index + 1, active.items.length)}`)),
@@ -316,7 +316,7 @@ function isAnswered(q) {
   const a = active.answers[q.id];
   if (!a) return false;
   if (active.mode === 'training') return !!a.done;
-  return typeOf(q) === 'open' ? !!(a.text || '').trim() : !!(a.sel && a.sel.length);
+  return !!(a.sel && a.sel.length);
 }
 
 function move(step) {
@@ -326,8 +326,13 @@ function move(step) {
   renderQuiz(true);
 }
 
-function noteBox(q) {
-  return q.note && h('div', { class: 'note' }, h('b', {}, T().noteHead), h('span', { lang: 'kk' }, q.note));
+// Everything that must stay hidden until the answer is checked.
+function notes(q) {
+  return [
+    needsReview(q) && h('div', { class: 'note' }, h('b', {}, T().noteHead),
+      q.note && h('p', { lang: 'kk' }, q.note), q.review && h('p', {}, q.review[lang])),
+    q.options.some(o => o.generated) && h('p', { class: 'fine' }, T().generatedNote),
+  ];
 }
 
 function optionList(q, order, answer, locked, onpick) {
@@ -336,24 +341,13 @@ function optionList(q, order, answer, locked, onpick) {
   return h('div', { class: 'options', role: multiple ? 'group' : 'radiogroup', 'aria-labelledby': 'qtext' + q.id }, order.map(oid => {
     const o = q.options.find(x => x.id === oid);
     const picked = (answer.sel || []).includes(oid);
-    const state = !locked ? '' : o.isCorrect ? ' locked good' : picked ? ' locked bad' : ' locked';
-    const mark = !locked ? '' : o.isCorrect ? (picked ? t.yourRight : t.rightOpt) : picked ? t.yourWrong : '';
+    const state = !locked ? '' : o.correct ? ' locked good' : picked ? ' locked bad' : ' locked';
+    const mark = !locked ? '' : o.correct ? (picked ? t.yourRight : t.rightOpt) : picked ? t.yourWrong : '';
     return h('label', { class: 'option' + state },
       h('input', { type: multiple ? 'checkbox' : 'radio', name: 'q' + q.id, value: oid, checked: picked, disabled: locked, onchange: onpick }),
       h('span', { class: 'txt', lang: 'kk' }, o.text),
       mark && h('span', { class: 'mark' }, mark));
   }));
-}
-
-function openReview(q, answer, result, onrate) {
-  const t = T();
-  return h('div', { class: 'selfcheck' },
-    h('p', {}, h('b', {}, t.yourAnswer + ': '), (answer.text || '').trim() || t.noText),
-    h('div', { class: 'option locked good' }, h('span', { class: 'txt', lang: 'kk' }, q.options[0].text), h('span', { class: 'mark' }, t.sourceAnswer)),
-    h('p', { style: 'margin-top:1rem' }, t.rate),
-    h('div', { class: 'row' },
-      btn(t.knew, () => onrate(true), result === 'correct' ? 'primary' : '', { 'aria-pressed': String(result === 'correct') }),
-      btn(t.missed, () => onrate(false), result === 'wrong' ? 'primary' : '', { 'aria-pressed': String(result === 'wrong') })));
 }
 
 function renderQuiz(focus) {
@@ -378,33 +372,19 @@ function renderQuiz(focus) {
     store.set('active', active);
     recordMistake(q.id, grade(q, answerFor(q.id), 'training'));
     renderQuiz();
-    app.querySelector('.verdict, .selfcheck').scrollIntoView({ block: 'nearest' });
-    $('next').focus({ preventScroll: true });
-  };
-  const rate = ok => {
-    answerFor(q.id).self = ok;
-    store.set('active', active);
-    recordMistake(q.id, ok ? 'correct' : 'wrong');
-    renderQuiz();
+    app.querySelector('.verdict').scrollIntoView({ block: 'nearest' });
     $('next').focus({ preventScroll: true });
   };
 
-  const checkBtn = training && !locked && btn(type === 'open' ? t.showAnswer : t.check, confirm, 'primary', { id: 'check' });
+  const checkBtn = training && !locked && btn(t.check, confirm, 'primary', { id: 'check' });
   const nextBtn = btn('', () => (last ? finishDialog() : move(1)), training && !locked ? '' : 'primary', { id: 'next' });
   const progress = h('progress', { max: active.items.length, value: done, 'aria-label': t.q });
   function syncButtons() {
     const chosen = !!((active.answers[q.id] || {}).sel || []).length;
-    if (checkBtn) checkBtn.disabled = type !== 'open' && !chosen;
+    if (checkBtn) checkBtn.disabled = !chosen;
     nextBtn.textContent = last ? t.finish : isAnswered(q) ? t.next : t.skip;
     progress.value = active.items.filter(i => isAnswered(BY_ID.get(i.q))).length;
   }
-
-  let body;
-  if (type === 'open') {
-    body = locked ? openReview(q, answer, result, rate)
-      : h('textarea', { placeholder: t.openPh, 'aria-labelledby': 'qtext' + q.id, value: answer.text || '',
-        oninput: e => { answerFor(q.id).text = e.target.value; save(); } });
-  } else body = optionList(q, item.o, answer, locked, pick);
 
   app.replaceChildren(
     h('div', {},
@@ -414,14 +394,13 @@ function renderQuiz(focus) {
       progress),
     h('section', { class: 'panel' },
       h('div', { class: 'row src' }, h('span', {}, `${t.docNo(q.id)}, ${t.section} ${'I'.repeat(q.section)}`),
-        q.flag && h('span', { class: 'tag warn' }, t.flagged)),
-      h('h1', { class: 'question', id: 'qtext' + q.id, lang: 'kk', tabindex: '-1' }, q.text),
-      type === 'multiple' && h('p', { class: 'hint', lang: 'kk' }, MULTI_HINT),
-      type === 'open' && !locked && h('p', { class: 'hint' }, t.openHint),
-      body,
+        needsReview(q) && h('span', { class: 'tag warn' }, t.flagged)),
+      h('h1', { class: 'question', id: 'qtext' + q.id, lang: 'kk', tabindex: '-1' }, q.question),
+      type === 'multiple' && h('p', { class: 'hint' }, t.multiHint),
+      optionList(q, item.o, answer, locked, pick),
       h('div', { 'aria-live': 'polite' },
-        (result === 'correct' || result === 'wrong') && h('p', { class: 'verdict ' + result }, t[result]),
-        locked && noteBox(q))),
+        result && h('p', { class: 'verdict ' + result }, t[result]),
+        locked && notes(q))),
     h('div', { class: 'nav' },
       btn(t.back, () => move(-1), '', { id: 'back', disabled: active.index === 0 }),
       h('span', { class: 'push' }), checkBtn, nextBtn),
@@ -480,8 +459,8 @@ function exportAttempt(attempt) {
       const q = BY_ID.get(id);
       const a = attempt.answers[id] || {};
       return {
-        id, type: typeOf(q), question: q.text, result: grade(q, a, attempt.mode), needsReview: q.flag, note: q.note,
-        writtenAnswer: a.text, options: o.map(oid => {
+        id, type: typeOf(q), question: q.question, result: grade(q, a, attempt.mode), needsReview: needsReview(q), note: q.note, reviewReason: q.review ? q.review.ru : null,
+        options: o.map(oid => {
           const opt = q.options.find(x => x.id === oid);
           return { ...opt, selected: (a.sel || []).includes(oid) };
         }),
@@ -507,45 +486,32 @@ function renderResults(attempt) {
     return { item, q, no: i + 1, answer: attempt.answers[q.id] || {}, result: grade(q, attempt.answers[q.id], attempt.mode) };
   });
   const wrongIds = rows.filter(r => r.result === 'wrong').map(r => r.q.id);
-  const shown = rows.filter(r => resultFilter === 'all' || (resultFilter === 'flagged' ? r.q.flag : r.result === resultFilter));
+  const shown = rows.filter(r => resultFilter === 'all' || (resultFilter === 'flagged' ? needsReview(r.q) : r.result === resultFilter));
   const setFilter = f => { resultFilter = f; renderResults(attempt); };
 
   const detail = r => h('div', { class: 'body' },
-    typeOf(r.q) === 'open'
-      ? openReview(r.q, r.answer, r.result, ok => {
-        const a = attempt.answers[r.q.id] || (attempt.answers[r.q.id] = {});
-        a.self = ok;
-        a.done = true;
-        recordMistake(r.q.id, ok ? 'correct' : 'wrong');
-        store.set('history', history);
-        const y = window.scrollY;
-        renderResults(attempt);
-        window.scrollTo(0, y);
-      })
-      : optionList(r.q, r.item.o, r.answer, true),
-    noteBox(r.q));
+    optionList(r.q, r.item.o, r.answer, true), notes(r.q));
   // Bodies are built on first opening, so 587 rows stay light.
   const row = r => {
     const el = h('details', { class: 'item' },
-      h('summary', {}, h('span', { class: 'no num' }, String(r.no)), h('span', { class: 't', lang: 'kk', id: 'qtext' + r.q.id }, r.q.text),
-        r.q.flag && h('span', { class: 'tag warn' }, r.q.flag === 'error' ? '❌' : '❓'),
+      h('summary', {}, h('span', { class: 'no num' }, String(r.no)), h('span', { class: 't', lang: 'kk', id: 'qtext' + r.q.id }, r.q.question),
+        needsReview(r.q) && h('span', { class: 'tag warn' }, r.q.flag === 'error' ? '❌' : '❓'),
         h('span', { class: 'tag ' + r.result }, t[r.result])));
     const fill = () => { if (el.children.length === 1) el.append(detail(r)); };
     el.addEventListener('toggle', () => { if (el.open) fill(); });
-    if (resultsOpen || resultFilter === 'pending') { fill(); el.open = true; }
+    if (resultsOpen) { fill(); el.open = true; }
     return el;
   };
   const stat = (label, value) => h('div', {}, h('dt', {}, label), h('dd', { class: 'num' }, String(value)));
   const filters = [['all', t.filterAll, s.total], ['correct', t.nCorrect, s.correct], ['wrong', t.nWrong, s.wrong],
-    ['skipped', t.nSkipped, s.skipped], ['pending', t.nPending, s.pending], ['flagged', t.setFlagged, s.flagged]];
+    ['skipped', t.nSkipped, s.skipped], ['flagged', t.setFlagged, s.flagged]];
 
   app.replaceChildren(
     h('section', { class: 'panel' },
       h('div', { class: 'score' }, h('span', { class: 'big num' }, `${s.percent}%`), h('h1', { style: 'font-size:1.3rem' }, `${t.results}: ${t[attempt.mode]}`)),
       h('dl', { class: 'stats' }, stat(t.total, s.total), stat(t.nCorrect, s.correct), stat(t.nWrong, s.wrong), stat(t.nSkipped, s.skipped),
-        s.pending ? stat(t.nPending, s.pending) : '', stat(t.time, fmtTime(attempt.elapsed))),
-      s.flagged > 0 && s.flagged < s.total && h('p', { class: 'fine' }, t.noFlag(s.percentWithoutFlagged, s.flagged)),
-      s.pending > 0 && h('div', { class: 'note row' }, h('span', {}, t.pendingD(s.pending)), btn(t.goPending, () => setFilter('pending'), 'primary'))),
+        stat(t.time, fmtTime(attempt.elapsed))),
+      s.flagged > 0 && s.flagged < s.total && h('p', { class: 'fine' }, t.noFlag(s.percentWithoutFlagged, s.flagged))),
     h('div', { class: 'row actions' },
       btn(t.retry(wrongIds.length), () => begin(wrongIds, { mode: attempt.mode }), 'primary', { id: 'retry', disabled: !wrongIds.length }),
       btn(t.again, () => { setup.mode = 'exam'; store.set('setup', setup); go('start'); }, '', { id: 'again' }),
@@ -591,7 +557,7 @@ $('theme').addEventListener('click', () => {
 });
 document.addEventListener('keydown', e => {
   if (view.name !== 'quiz' || !active || $('dialog').open || e.ctrlKey || e.metaKey || e.altKey) return;
-  if (e.target.closest('textarea, button')) return;
+  if (e.target.closest('button')) return;
   if (/^[1-9]$/.test(e.key)) {
     const input = app.querySelectorAll('.options input')[e.key - 1];
     if (input && !input.disabled) input.click();

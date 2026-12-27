@@ -1,4 +1,4 @@
-"""Checks questions.js against the source DOCX and writes the two JSON reports.
+"""Checks questions.js against the source DOCX and writes the three JSON reports.
 
 Deliberately shares no code with build_questions.py: the DOCX is read here with regular
 expressions over the raw XML, and the green text colour is used as a second witness for ✔.
@@ -28,9 +28,11 @@ data = json.loads(js[js.index('=') + 1:].strip().rstrip(';'))
 qs = data['questions']
 rebuilt = []
 for q in qs:
-    rebuilt.append(f"{q['id']}. {q['text']}")
+    rebuilt.append(f"{q['id']}. {q['question']}")
     for o in q['options']:
-        rebuilt.append(('✔ ' if o['isCorrect'] and not q.get('firstOptionRule') else '○ ') + o['text'])
+        if o['generated']:
+            continue
+        rebuilt.append(('✔ ' if o['correct'] and not q.get('firstOptionRule') else '○ ') + o['text'])
     if q['note']:
         rebuilt.append(q['note'])
 
@@ -49,11 +51,14 @@ for line in header:
         declared[m[1]] = ids
         assert len(ids) == int(m[2])
 flagged = {f: [q['id'] for q in qs if q['flag'] == f] for f in ('error', 'doubt')}
-ncorrect = lambda q: sum(o['isCorrect'] for o in q['options'])
+ncorrect = lambda q: sum(o['correct'] for o in q['options'])
 ids = [o['id'] for q in qs for o in q['options']]
 marks = sum(t.startswith('✔') for t, _, _ in body)
 multi = [q['id'] for q in qs if ncorrect(q) > 1]
-opened = [q['id'] for q in qs if len(q['options']) == 1]
+source = lambda q: [o for o in q['options'] if not o['generated']]
+extra = lambda q: [o for o in q['options'] if o['generated']]
+opened = [q['id'] for q in qs if len(source(q)) == 1]
+norm = lambda s: re.sub(r'\W+', '', s.lower())
 rule3 = [q['id'] for q in qs if q.get('firstOptionRule')]
 
 check('587 вопросов, номера 1–587 без пропусков', [q['id'] for q in qs] == list(range(1, 588)), len(qs))
@@ -70,25 +75,40 @@ check('Вопросы с ❓ совпадают со списком в шапк�
 check('Вопросы без отметок: применено правило первого варианта', True,
       f'{len(rule3)} — в этом файле у каждого вопроса уже есть ✔')
 
-norm = lambda s: re.sub(r'\W+', '', s.lower())
+gen = [q for q in qs if extra(q)]
+check('Варианты добавлены ровно к тем вопросам, где в DOCX был только ответ',
+      [q['id'] for q in gen] == opened, len(gen))
+check('К каждому из них добавлено 4 варианта, все неправильные',
+      all(len(extra(q)) == 4 and not any(o['correct'] for o in extra(q)) for q in gen), sum(len(extra(q)) for q in gen))
+check('Добавленные варианты не повторяют ответ и друг друга',
+      all(len({norm(o['text']) for o in q['options']}) == len(q['options']) for q in gen), len(gen))
+check('Тип single/multiple соответствует числу правильных вариантов',
+      all(q['type'] == ('multiple' if ncorrect(q) > 1 else 'single') for q in qs), f'multiple: {len(multi)}')
+check('У каждого вопроса не меньше 5 вариантов', min(len(q['options']) for q in qs) >= 5, len(qs))
+
 groups = collections.defaultdict(list)
 for q in qs:
-    groups[norm(q['text'])].append(q)
-first_only = {s: [q for q in qs if q['section'] == s and len(q['options']) > 1] for s in (2, 3)}
-unverifiable = [q['id'] for s in first_only for q in first_only[s] if q['options'][0]['isCorrect']]
+    groups[norm(q['question'])].append(q)
+first_only = {s: [q for q in qs if q['section'] == s and len(source(q)) > 1] for s in (2, 3)}
+unverifiable = [q['id'] for s in first_only for q in first_only[s] if q['options'][0]['correct']]
 
 report = {
     'source': os.path.basename(docx),
     'passed': all(c['passed'] for c in checks),
-    'totals': {'questions': len(qs), 'single': len(qs) - len(multi) - len(opened), 'multiple': len(multi),
-               'open_no_variants': len(opened), 'options': len(ids), 'correct_options': marks,
+    'totals': {'questions': len(qs), 'single': len(qs) - len(multi), 'multiple': len(multi),
+               'with_generated_options': len(gen),
+               'options': len(ids), 'options_from_docx': sum(len(source(q)) for q in qs),
+               'options_generated': sum(len(extra(q)) for q in qs), 'correct_options': marks,
                'flag_error': len(flagged['error']), 'flag_doubt': len(flagged['doubt'])},
     'checks': checks,
 }
 
 
 def entry(q):
-    return {'id': q['id'], 'question': q['text'], 'note': q['note'], 'options': q['options']}
+    e = {'id': q['id'], 'question': q['question'], 'note': q['note'], 'options': q['options']}
+    if q.get('review'):
+        e['reviewReason'] = q['review']['ru']
+    return e
 
 
 review = {
@@ -99,19 +119,29 @@ review = {
                   'count': len(flagged['error']), 'questions': [entry(q) for q in qs if q['flag'] == 'error']},
         'doubt': {'description': '❓ Сомнительный вопрос или ответ по пометке документа.',
                   'count': len(flagged['doubt']), 'questions': [entry(q) for q in qs if q['flag'] == 'doubt']},
-        'no_variants': {'description': 'В документе есть только ответ, без вариантов. В приложении — открытый '
-                                       'вопрос с самопроверкой.',
-                        'count': len(opened), 'questions': [entry(q) for q in qs if q['id'] in opened]},
+        'ambiguous_source_answer': {
+            'description': 'Ответ источника неоднозначен (замечено при составлении вариантов). Засчитывается '
+                           'ответ документа.',
+            'count': sum(bool(q.get('review')) for q in qs), 'questions': [entry(q) for q in qs if q.get('review')]},
         'always_first': {'description': 'Разделы II и III: правильным всегда отмечен первый вариант. По пояснению '
                                         'документа первый вариант брался, когда ответ не был отмечен; какие из этих '
                                         'ответов были отмечены изначально, по файлу установить нельзя.',
                          'count': len(unverifiable), 'questionIds': unverifiable},
         'repeated_text': {'description': 'Повторяющийся текст вопроса. Повторы сохранены.',
-                          'groups': [{'ids': [q['id'] for q in g], 'question': g[0]['text']}
+                          'groups': [{'ids': [q['id'] for q in g], 'question': g[0]['question']}
                                      for g in groups.values() if len(g) > 1]},
     },
 }
-for name, obj in (('validation-report.json', report), ('review-questions.json', review)):
+generated_report = {
+    'source': os.path.basename(docx),
+    'description': 'Неправильные варианты, которых нет в DOCX. Правильный ответ взят из DOCX без изменений.',
+    'questions_count': len(gen), 'options_count': sum(len(extra(q)) for q in gen),
+    'questions': [{'id': q['id'], 'question': q['question'],
+                   'sourceAnswer': source(q)[0], 'generatedOptions': extra(q),
+                   'needsManualReview': bool(q['flag'] or q.get('review')),
+                   'reviewReason': (q.get('review') or {}).get('ru'), 'documentNote': q['note']} for q in gen],
+}
+for name, obj in (('generated-options-report.json', generated_report), ('validation-report.json', report), ('review-questions.json', review)):
     with open(os.path.join(out, name), 'w', encoding='utf-8', newline='\n') as f:
         json.dump(obj, f, ensure_ascii=False, indent=2)
 

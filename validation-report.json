@@ -3,10 +3,12 @@
   "passed": true,
   "totals": {
     "questions": 587,
-    "single": 432,
+    "single": 507,
     "multiple": 80,
-    "open_no_variants": 75,
-    "options": 2806,
+    "with_generated_options": 75,
+    "options": 3106,
+    "options_from_docx": 2806,
+    "options_generated": 300,
     "correct_options": 715,
     "flag_error": 14,
     "flag_doubt": 23
@@ -40,7 +42,7 @@
     {
       "check": "ID вариантов уникальны",
       "passed": true,
-      "detail": 2806
+      "detail": 3106
     },
     {
       "check": "Вопросы с ❌ совпадают со списком в шапке, пояснения сохранены",
@@ -95,6 +97,31 @@
       "check": "Вопросы без отметок: применено правило первого варианта",
       "passed": true,
       "detail": "0 — в этом файле у каждого вопроса уже есть ✔"
+    },
+    {
+      "check": "Варианты добавлены ровно к тем вопросам, где в DOCX был только ответ",
+      "passed": true,
+      "detail": 75
+    },
+    {
+      "check": "К каждому из них добавлено 4 варианта, все неправильные",
+      "passed": true,
+      "detail": 300
+    },
+    {
+      "check": "Добавленные варианты не повторяют ответ и друг друга",
+      "passed": true,
+      "detail": 75
+    },
+    {
+      "check": "Тип single/multiple соответствует числу правильных вариантов",
+      "passed": true,
+      "detail": "multiple: 80"
+    },
+    {
+      "check": "У каждого вопроса не меньше 5 вариантов",
+      "passed": true,
+      "detail": 587
     }
   ]
 }

@@ -13,37 +13,44 @@
             {
               "id": "28-1",
               "text": "белгілі бір мәселені шешу үшін таңдап алынған жол",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "28-2",
               "text": "шынайы, ақиқат білімге қатысы жоқ әрекет",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "28-3",
               "text": "бірін-бірі теріске шығару",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "28-4",
               "text": "сыншылдық көзқарас",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "28-5",
               "text": "қалай болса солай белгілеу",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "28-6",
               "text": "адам санасынан тыс",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "28-7",
               "text": "қолданылатын айла мен әрекеттер жиынтығы",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             }
           ]
         },
@@ -55,32 +62,38 @@
             {
               "id": "67-1",
               "text": "негізсіз білім",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "67-2",
               "text": "дәлелденбеген",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "67-3",
               "text": "қорытындыланбаған",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "67-4",
               "text": "ғылыми білім",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "67-5",
               "text": "күмәнді білім",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "67-6",
               "text": "қарапайым білім",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             }
           ]
         },
@@ -92,32 +105,38 @@
             {
               "id": "97-1",
               "text": "баяндасын",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "97-2",
               "text": "баяндаймын",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "97-3",
               "text": "жазу",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "97-4",
               "text": "жазамын",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "97-5",
               "text": "талдау",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "97-6",
               "text": "талдаймын",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -129,27 +148,32 @@
             {
               "id": "154-1",
               "text": "дедукция әдісі",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "154-2",
               "text": "индукциялық әдіс",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "154-3",
               "text": "абстракциялық ойлау әдісі",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "154-4",
               "text": "тарихи әдіс",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "154-5",
               "text": "логикалық әдіс",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -161,27 +185,32 @@
             {
               "id": "225-1",
               "text": "эпикуршылдарға",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "225-2",
               "text": "пифагоршылдарға",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "225-3",
               "text": "натурфилософтарға",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "225-4",
               "text": "софистерге",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "225-5",
               "text": "стоиктерге",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -193,27 +222,32 @@
             {
               "id": "239-1",
               "text": "Д. Дидро",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "239-2",
               "text": "Вольтер",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "239-3",
               "text": "Ламетри",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "239-4",
               "text": "Гельвеций",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "239-5",
               "text": "Руссо",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -225,27 +259,32 @@
             {
               "id": "270-1",
               "text": "Жақсылық",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "270-2",
               "text": "Іс-әрекет",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "270-3",
               "text": "Ар-ождан",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "270-4",
               "text": "Әдеп",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "270-5",
               "text": "Бақыт",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -257,7 +296,32 @@
             {
               "id": "314-1",
               "text": "Әл-Бируни",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
+            },
+            {
+              "id": "314-2",
+              "text": "Әл-Фараби",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "314-3",
+              "text": "Әл-Кинди",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "314-4",
+              "text": "Ибн Рушд",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "314-5",
+              "text": "Әл-Ғазали",
+              "correct": false,
+              "generated": true
             }
           ]
         },
@@ -269,7 +333,32 @@
             {
               "id": "319-1",
               "text": "интерпретация",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
+            },
+            {
+              "id": "319-2",
+              "text": "интуиция",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "319-3",
+              "text": "фальсификация",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "319-4",
+              "text": "интроспекция",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "319-5",
+              "text": "медитация",
+              "correct": false,
+              "generated": true
             }
           ]
         },
@@ -281,27 +370,32 @@
             {
               "id": "396-1",
               "text": "Адам болмысының мәнін түсіну үшін «шекаралық жағдайларды» зерттеу",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "396-2",
               "text": "Болмысты тек ғылыми категория ретінде қарастыру",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "396-3",
               "text": "Болмыс пен ойлаудың еш байланысы жоқ деп санау",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "396-4",
               "text": "Болмыс тек табиғат заңдарымен шектеледі деп есептеу",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "396-5",
               "text": "Болмыстың тек діни мәнін зерттеу",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -313,27 +407,32 @@
             {
               "id": "403-1",
               "text": "Толықсып, жетілген рухани ілім",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "403-2",
               "text": "Тек логикалық ойлау арқылы білім алу",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "403-3",
               "text": "Тек тәжірибе арқылы білім жинақтау",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "403-4",
               "text": "Қоғамдық сана арқылы білім алу",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "403-5",
               "text": "Тек шығармашылық үдерістің толықтай нәтижесі",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -345,27 +444,32 @@
             {
               "id": "415-1",
               "text": "Адамның сезім мүшелері арқылы бейнеленетін сыртқы дүние",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "415-2",
               "text": "Ақиқаттың абсолютті мәні",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "415-3",
               "text": "Тек ақыл-ой арқылы түсінілетін құбылыстар",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "415-4",
               "text": "Ғылыми заңдылықтардың жиынтығы",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "415-5",
               "text": "Тәжірибелік зерттеулер нәтижесі",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -377,27 +481,32 @@
             {
               "id": "467-1",
               "text": "даралық",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "467-2",
               "text": "адамзат",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "467-3",
               "text": "тұлға",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "467-4",
               "text": "индивид",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "467-5",
               "text": "субъект",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -409,27 +518,32 @@
             {
               "id": "572-1",
               "text": "Жанның жоғарғы ләззат алуы",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "572-2",
               "text": "Жанның өлместігі",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "572-3",
               "text": "Жанның материалдылығы",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "572-4",
               "text": "Жанның еркіндігі",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "572-5",
               "text": "Жанның идеалдылығы",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         }
@@ -447,37 +561,44 @@
             {
               "id": "56-1",
               "text": "академиктер",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "56-2",
               "text": "дидактика",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "56-3",
               "text": "техниктер",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "56-4",
               "text": "қарапайым",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "56-5",
               "text": "ғылыми емес",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "56-6",
               "text": "мифтік",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "56-7",
               "text": "жалған",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -489,37 +610,44 @@
             {
               "id": "60-1",
               "text": "академиялық",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "60-2",
               "text": "прозалық",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "60-3",
               "text": "поэзия",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "60-4",
               "text": "реализм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "60-5",
               "text": "техникалық",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "60-6",
               "text": "натурализм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "60-7",
               "text": "романтизм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -531,37 +659,44 @@
             {
               "id": "64-1",
               "text": "ғылыми дәреже алу үшін көпшілік алдында қорғауға даярланған ғылыми еңбек",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "64-2",
               "text": "кітап мазмұны, ғылыми жұмыс, ғылыми зерттеу қорытындылары туралы көпшілік алдында қысқаша баяндау",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "64-3",
               "text": "оқу бағдарламасы мен дидактиканың талаптарына, оқыту мақсатына сай оқу пәнінің мазмұнын ғылыми негізде, жүйелі баяндайтын кітап",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "64-4",
               "text": "ғылыми дәреже алу үшін міндетті әдеби және ғылыми тақырыптарға жазылған шығарма",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "64-5",
               "text": "Ғылым, техника, өнер жаңалықтары заман талабына сай бүгінгі өмірдің практикалық міндеттерімен байланыстырып отыратын мақала",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "64-6",
               "text": "оқиға желісіне құрылған шығарма",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "64-7",
               "text": "көпшілік алдында қорғау жүйесі",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             }
           ]
         },
@@ -573,37 +708,44 @@
             {
               "id": "65-1",
               "text": "С.А.Пушкин",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "65-2",
               "text": "М.Ю.Лермонтов",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "65-3",
               "text": "В.Г.Белинский",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "65-4",
               "text": "Л.Н.Толстой",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "65-5",
               "text": "Н.В.Гоголь",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "65-6",
               "text": "Н.А.Бердяев",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "65-7",
               "text": "И.С.Тургенев",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -615,32 +757,38 @@
             {
               "id": "75-1",
               "text": "экстернализм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "75-2",
               "text": "интернализм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "75-3",
               "text": "позитивизм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "75-4",
               "text": "метафизика",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "75-5",
               "text": "махизм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "75-6",
               "text": "эпистемология",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             }
           ]
         },
@@ -652,32 +800,38 @@
             {
               "id": "98-1",
               "text": "ойдан шығарылған",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "98-2",
               "text": "ғылыми нәтижелерді кең баяндау",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "98-3",
               "text": "жарнамалық",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "98-4",
               "text": "ақпараттарға шолу",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "98-5",
               "text": "саяси шолу",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "98-6",
               "text": "жалпылама ақпарат",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             }
           ]
         },
@@ -689,32 +843,38 @@
             {
               "id": "99-1",
               "text": "деректерді ықшам баяндау",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "99-2",
               "text": "пікірталастық",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "99-3",
               "text": "ойдан шығарылған",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "99-4",
               "text": "ақпараттарға шолу",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "99-5",
               "text": "саяси шолу",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "99-6",
               "text": "жалпылама ақпарат",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             }
           ]
         },
@@ -726,27 +886,32 @@
             {
               "id": "172-1",
               "text": "ғылымның пайда болуы",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "172-2",
               "text": "теоцентризмнің дамуы",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "172-3",
               "text": "космоцентризмнің пайда болуы",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "172-4",
               "text": "антпропоцентризмнің пайда болуы",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "172-5",
               "text": "натурфилософияның пайда болуы",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -758,27 +923,32 @@
             {
               "id": "226-1",
               "text": "П.Абельяр",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "226-2",
               "text": "Ф.Аквинский",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "226-3",
               "text": "А.Аврелии",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "226-4",
               "text": "С.Брабантский",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "226-5",
               "text": "А.Росцеллин",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -790,27 +960,32 @@
             {
               "id": "236-1",
               "text": "Әль- Фараби",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "236-2",
               "text": "Ибн Рушд",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "236-3",
               "text": "Аквинский",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "236-4",
               "text": "Августин",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "236-5",
               "text": "Әль Бируни",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -822,27 +997,32 @@
             {
               "id": "249-1",
               "text": "Реализм",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "249-2",
               "text": "Скептицизм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "249-3",
               "text": "Антагонизм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "249-4",
               "text": "Ленинизм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "249-5",
               "text": "Солипсизм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -854,27 +1034,32 @@
             {
               "id": "250-1",
               "text": "Істі",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "250-2",
               "text": "Жұмсақ жүректі",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "250-3",
               "text": "Пайдасыз",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "250-4",
               "text": "Жақсылық жасау",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "250-5",
               "text": "Жаралы",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -886,27 +1071,32 @@
             {
               "id": "276-1",
               "text": "Қайырымдылық",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "276-2",
               "text": "Бақыт",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "276-3",
               "text": "Махаббат",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "276-4",
               "text": "Ұқыптылық",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "276-5",
               "text": "Шыдамдылық",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -918,27 +1108,32 @@
             {
               "id": "277-1",
               "text": "Августин Блаженный",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "277-2",
               "text": "Константин",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "277-3",
               "text": "Николай Кузанский",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "277-4",
               "text": "Фома Кем",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "277-5",
               "text": "Фома Аквинский",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -950,7 +1145,32 @@
             {
               "id": "323-1",
               "text": "Л. Витгенштейн",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
+            },
+            {
+              "id": "323-2",
+              "text": "М. Хайдеггер",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "323-3",
+              "text": "А. Бергсон",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "323-4",
+              "text": "К. Ясперс",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "323-5",
+              "text": "Г. Гадамер",
+              "correct": false,
+              "generated": true
             }
           ]
         },
@@ -962,7 +1182,32 @@
             {
               "id": "332-1",
               "text": "Пифагор теориясы",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
+            },
+            {
+              "id": "332-2",
+              "text": "температураны өлшеу",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "332-3",
+              "text": "өсімдіктерді сипаттау",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "332-4",
+              "text": "аспан денелерін бақылау",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "332-5",
+              "text": "зертханалық тәжірибе",
+              "correct": false,
+              "generated": true
             }
           ]
         },
@@ -974,7 +1219,32 @@
             {
               "id": "340-1",
               "text": "ХХ ғасыр",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
+            },
+            {
+              "id": "340-2",
+              "text": "ХV ғасыр",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "340-3",
+              "text": "ХVI ғасыр",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "340-4",
+              "text": "ХVII ғасыр",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "340-5",
+              "text": "ХVIII ғасыр",
+              "correct": false,
+              "generated": true
             }
           ]
         },
@@ -986,27 +1256,32 @@
             {
               "id": "374-1",
               "text": "Саналы, бейсаналы, сана астары",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "374-2",
               "text": "Ақыл, рух, сана",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "374-3",
               "text": "Парасат, пайым, түйсік",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "374-4",
               "text": "Тек саналы және бейсаналы деңгейлер",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "374-5",
               "text": "Логикалық және интуитивтік сана",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -1018,27 +1293,32 @@
             {
               "id": "419-1",
               "text": "Ш.Уәлиханов",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "419-2",
               "text": "А.Құнанбаев",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "419-3",
               "text": "Ш.Құдайбердіұлы",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "419-4",
               "text": "Ы.Алтынсарин",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "419-5",
               "text": "Б.Момышұлы",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -1050,27 +1330,32 @@
             {
               "id": "438-1",
               "text": "Қозғалыс пен тыныштық",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "438-2",
               "text": "Мазмұн мен форма",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "438-3",
               "text": "Бар және жоқ",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "438-4",
               "text": "Ойлау мен ақыл",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "438-5",
               "text": "Жақсы және жаман",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -1082,27 +1367,32 @@
             {
               "id": "472-1",
               "text": "туу",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "472-2",
               "text": "еркіндік",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "472-3",
               "text": "бахыт",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "472-4",
               "text": "сенім",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "472-5",
               "text": "өмірдің мәнін іздеу",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -1114,27 +1404,32 @@
             {
               "id": "516-1",
               "text": "Еркіндік - бұл адамға тек қоғамдық келісім арқылы беріледі",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "516-2",
               "text": "Еркіндік тек табиғи жағдайда ғана мүмкін",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "516-3",
               "text": "Адамдар еркіндігін экономикалық тәуелділіктен шектейді",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "516-4",
               "text": "Еркіндік тек сыртқы әлемнің заңдылықтарына бағынады",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "516-5",
               "text": "Еркіндік адамның қоғамдағы орын алған шектелген мүмкіндіктері",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         },
@@ -1146,192 +1441,41 @@
             {
               "id": "561-1",
               "text": "Фетишизм",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
             },
             {
               "id": "561-2",
               "text": "Баптизм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "561-3",
               "text": "Дадаизм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "561-4",
               "text": "Кальвинизм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             },
             {
               "id": "561-5",
               "text": "Шиизм",
-              "isCorrect": false
+              "correct": false,
+              "generated": false
             }
           ]
         }
       ]
     },
-    "no_variants": {
-      "description": "В документе есть только ответ, без вариантов. В приложении — открытый вопрос с самопроверкой.",
-      "count": 75,
+    "ambiguous_source_answer": {
+      "description": "Ответ источника неоднозначен (замечено при составлении вариантов). Засчитывается ответ документа.",
+      "count": 6,
       "questions": [
-        {
-          "id": 194,
-          "question": "Әмбебап құндылықтар, оның табиғаты мен адам өмірінде көрінісі мен қызметтерін, адамдардың жеке және ұжымдық мінез-құлықтарын зерттейтін гуманитарлық пәндер жүйесі",
-          "note": null,
-          "options": [
-            {
-              "id": "194-1",
-              "text": "Рух туралы ғылымдар",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 195,
-          "question": "Адамзат іс-әрекетін негізгі жақтарында: пәндік, мақсаттық, процессуалдық және нәтижелік түрде зерттейтін көп түрлі ғылыми пәндер",
-          "note": null,
-          "options": [
-            {
-              "id": "195-1",
-              "text": "Мәдениет туралы ғылымдар",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 281,
-          "question": "Канттың «Мен нені біле аламын? Мен не істеуім керек? Мен неге үміттене аламын?» деген әйгілі сұрақтарының мәні неде",
-          "note": null,
-          "options": [
-            {
-              "id": "281-1",
-              "text": "адам деген не",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 282,
-          "question": "Ақыл мен ғылымның негізінде қоғам мен табиғаттың өзара әрекеттесу процесін анықтау үшін В.И. Вернадский ұсынған ұғым",
-          "note": null,
-          "options": [
-            {
-              "id": "282-1",
-              "text": "ноосфера",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 283,
-          "question": "Ақыл-ойды танымның негізі деп танитын философиялық бағыт",
-          "note": null,
-          "options": [
-            {
-              "id": "283-1",
-              "text": "Рационализм",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 284,
-          "question": "Араб халифатындағы әйгілі «Даналық үйі» орналасқан қала",
-          "note": null,
-          "options": [
-            {
-              "id": "284-1",
-              "text": "Бағдат",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 285,
-          "question": "Бадендік неокантшылдық мектебінің өкілі",
-          "note": null,
-          "options": [
-            {
-              "id": "285-1",
-              "text": "В. Виндельбандт",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 286,
-          "question": "Гносеологияның негізгі категорияларына мыналар жатпайды",
-          "note": null,
-          "options": [
-            {
-              "id": "286-1",
-              "text": "Бейболмыс",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 287,
-          "question": "Ғылым мен дінді біріктірген философиялық бағыт",
-          "note": null,
-          "options": [
-            {
-              "id": "287-1",
-              "text": "деизм",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 288,
-          "question": "Ғылым тарихын әртүрлі ғылыми қауымдастықтар арасындағы бәсекелестік күресінің эпизодтарының кезектесуі ретінде ұсынған американдық философ",
-          "note": null,
-          "options": [
-            {
-              "id": "288-1",
-              "text": "Т. Кун",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 289,
-          "question": "«Ғылымдардың жіктелуі туралы сөз» еңбегінің авторы",
-          "note": null,
-          "options": [
-            {
-              "id": "289-1",
-              "text": "Әл-Фараби",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 290,
-          "question": "Ғылымды жалпы парадигмамен біріктірілген қауымдастық деп анықтаған ХХ ғасыр философы",
-          "note": null,
-          "options": [
-            {
-              "id": "290-1",
-              "text": "Т. Кун",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 291,
-          "question": "Ғылыми білімнің ақиқаты көрініс табады",
-          "note": null,
-          "options": [
-            {
-              "id": "291-1",
-              "text": "ғылыми білім қоршаған шындықты объективті түрде бейнелейді",
-              "isCorrect": true
-            }
-          ]
-        },
         {
           "id": 292,
           "question": "Ғылыми зерттеу басталады",
@@ -1340,9 +1484,35 @@
             {
               "id": "292-1",
               "text": "идеядан",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
+            },
+            {
+              "id": "292-2",
+              "text": "қорытындыдан",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "292-3",
+              "text": "жарияланымнан",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "292-4",
+              "text": "заңнан",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "292-5",
+              "text": "теориядан",
+              "correct": false,
+              "generated": true
             }
-          ]
+          ],
+          "reviewReason": "Ответ источника неоднозначен: началом исследования часто называют и научную проблему. Этот вариант намеренно не добавлен."
         },
         {
           "id": 293,
@@ -1352,21 +1522,35 @@
             {
               "id": "293-1",
               "text": "концепция",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 294,
-          "question": "«Ғылыми революциялардың құрылымы» кітабының авторы",
-          "note": null,
-          "options": [
+              "correct": true,
+              "generated": false
+            },
             {
-              "id": "294-1",
-              "text": "Т. Кун",
-              "isCorrect": true
+              "id": "293-2",
+              "text": "факт",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "293-3",
+              "text": "болжам",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "293-4",
+              "text": "термин",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "293-5",
+              "text": "аксиома",
+              "correct": false,
+              "generated": true
             }
-          ]
+          ],
+          "reviewReason": "Формулировка и ответ источника слишком общие: под описание подходят и другие понятия, например парадигма."
         },
         {
           "id": 295,
@@ -1376,9 +1560,35 @@
             {
               "id": "295-1",
               "text": "эпистемология",
-              "isCorrect": true
+              "correct": true,
+              "generated": false
+            },
+            {
+              "id": "295-2",
+              "text": "онтология",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "295-3",
+              "text": "аксиология",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "295-4",
+              "text": "антропология",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "295-5",
+              "text": "этика",
+              "correct": false,
+              "generated": true
             }
-          ]
+          ],
+          "reviewReason": "Вопросы № 295 и 296 почти одинаковы, но ответы в источнике разные: эпистемология и гносеология."
         },
         {
           "id": 296,
@@ -1388,21 +1598,35 @@
             {
               "id": "296-1",
               "text": "гносеология",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 297,
-          "question": "Ғылыми танымның ақырғы нәтижесі",
-          "note": null,
-          "options": [
+              "correct": true,
+              "generated": false
+            },
             {
-              "id": "297-1",
-              "text": "теория",
-              "isCorrect": true
+              "id": "296-2",
+              "text": "онтология",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "296-3",
+              "text": "аксиология",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "296-4",
+              "text": "антропология",
+              "correct": false,
+              "generated": true
+            },
+            {
+              "id": "296-5",
+              "text": "эстетика",
+              "correct": false,
+              "generated": true
             }
-          ]
+          ],
+          "reviewReason": "Вопросы № 295 и 296 почти одинаковы, но ответы в источнике разные: эпистемология и гносеология."
         },
         {
           "id": 298,
@@ -1412,477 +1636,35 @@
             {
               "id": "298-1",
               "text": "нақты объектілерге қатысты",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 299,
-          "question": "Ғылыми-зерттеу бағдарламаларының теориясы мен әдістемесінің авторы",
-          "note": null,
-          "options": [
+              "correct": true,
+              "generated": false
+            },
             {
-              "id": "299-1",
-              "text": "И. Лакатос",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 300,
-          "question": "Д. Дидро, Гельвеций, А. Құнанбаев, Ы. Алтынсарин сияқты философтардың көзқарастарына ортақ нәрсе",
-          "note": null,
-          "options": [
+              "id": "298-2",
+              "text": "жеке пікірлерге қатысты",
+              "correct": false,
+              "generated": true
+            },
             {
-              "id": "300-1",
-              "text": "парасатты өмір идеясы, білімді тарату",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 301,
-          "question": "«Дәрігерлік ғылымның ережелері» авторы",
-          "note": null,
-          "options": [
+              "id": "298-3",
+              "text": "діни нанымдарға қатысты",
+              "correct": false,
+              "generated": true
+            },
             {
-              "id": "301-1",
-              "text": "Ибн-Сина",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 302,
-          "question": "Дүниетанымның ең ертедегі тарихи түрі",
-          "note": null,
-          "options": [
+              "id": "298-4",
+              "text": "көркем бейнелерге қатысты",
+              "correct": false,
+              "generated": true
+            },
             {
-              "id": "302-1",
-              "text": "миф",
-              "isCorrect": true
+              "id": "298-5",
+              "text": "мифтік кейіпкерлерге қатысты",
+              "correct": false,
+              "generated": true
             }
-          ]
-        },
-        {
-          "id": 303,
-          "question": "Дүниетанымның соңғы тарихи түрі",
-          "note": null,
-          "options": [
-            {
-              "id": "303-1",
-              "text": "философия",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 304,
-          "question": "Ежелгі өркениеттердегі ғылым атауы",
-          "note": null,
-          "options": [
-            {
-              "id": "304-1",
-              "text": "протоғылым",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 305,
-          "question": "Жаңа дәуір философиясындағы білімге кедергі келтіретін кедергілер туралы ілімді («ақыл-ойдың елестерін») ұсынған ойшыл",
-          "note": null,
-          "options": [
-            {
-              "id": "305-1",
-              "text": "Ф. Бэкон",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 306,
-          "question": "Жаңа дәуір философиясындағы ғылыми методологияның негізін салушы",
-          "note": null,
-          "options": [
-            {
-              "id": "306-1",
-              "text": "Ф. Бэкон",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 307,
-          "question": "Жаңа дәуір философиясындағы сенсуалист ойшыл",
-          "note": null,
-          "options": [
-            {
-              "id": "307-1",
-              "text": "Д. Локк",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 308,
-          "question": "Жаңа дәуір философиясындағы танымның дедуктивті әдісін жасаушы",
-          "note": null,
-          "options": [
-            {
-              "id": "308-1",
-              "text": "Р. Декарт",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 309,
-          "question": "Жаңа дәуір философиясының ойшылдарына жатпайтыны",
-          "note": null,
-          "options": [
-            {
-              "id": "309-1",
-              "text": "У.Оккам",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 310,
-          "question": "Жаңа дәуірдегі эмпиризм философиясын жақтаушылар танымның жетекші әдісі ретінде санайды",
-          "note": null,
-          "options": [
-            {
-              "id": "310-1",
-              "text": "индукция",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 311,
-          "question": "Жаңа заман философиясында «Әдіс туралы пайымдаулар» еңбегінің авторы",
-          "note": null,
-          "options": [
-            {
-              "id": "311-1",
-              "text": "Р. Декарт",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 312,
-          "question": "Жаңа заман философиясындағы «Жаңа Органон» еңбегінің авторы",
-          "note": null,
-          "options": [
-            {
-              "id": "312-1",
-              "text": "Ф. Бэкон",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 313,
-          "question": "Жаңа заман философиясындағы эмпиризм философиясының негізін салушы",
-          "note": null,
-          "options": [
-            {
-              "id": "313-1",
-              "text": "Ф. Бэкон",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 314,
-          "question": "Жердің Күнді айналуын алғаш ұсынған араб ойшылы",
-          "note": "❌ ҚАТЕ / ҚАЙШЫЛЫҚ Әл-Бируни араб емес (Хорезмнен шыққан ғалым). Жердің Күнді айналуын одан бұрын Аристарх Самосский ұсынған; Бируни бұл мүмкіндікті талқылаған.",
-          "options": [
-            {
-              "id": "314-1",
-              "text": "Әл-Бируни",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 315,
-          "question": "Жоғары мәдени құндылық ретіндегі ғылыми таным туралы түсініктер тән",
-          "note": null,
-          "options": [
-            {
-              "id": "315-1",
-              "text": "сциентизмге",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 316,
-          "question": "Заттың немесе құбылыстың бастапқы сезімдік бейнесі қалай аталады",
-          "note": null,
-          "options": [
-            {
-              "id": "316-1",
-              "text": "түйсік",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 317,
-          "question": "Қазіргі заманғы ғылымды сипаттайтын",
-          "note": null,
-          "options": [
-            {
-              "id": "317-1",
-              "text": "зерттелетін құбылыстарды тұтастай және жан-жақты қамтуға ұмтылу",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 318,
-          "question": "Л.Н. Гумилевтің әлеуметтік-философиялық концепциясында адам қызметінде көрініс беретін ерекше табиғи-рухани энергия",
-          "note": null,
-          "options": [
-            {
-              "id": "318-1",
-              "text": "пассионарлық",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 319,
-          "question": "Логикалық позитивизмді жақтаушылардың пікірінше танымның негізгі принциптерінің бірі",
-          "note": "❌ ҚАТЕ / ҚАЙШЫЛЫҚ Логикалық позитивизмнің негізгі принципі — верификация (тексерілу). Нұсқаларда ол болмаса, оқытушыдан нақтылаңыз.",
-          "options": [
-            {
-              "id": "319-1",
-              "text": "интерпретация",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 320,
-          "question": "«Манас» жырын алғаш ғылыми негізде жазған автор",
-          "note": null,
-          "options": [
-            {
-              "id": "320-1",
-              "text": "Ш. Уалиханов",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 321,
-          "question": "Марбургтік неокантшылдық мектебінің өкілі",
-          "note": null,
-          "options": [
-            {
-              "id": "321-1",
-              "text": "Г. Коген",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 322,
-          "question": "Марксизм философиясы қолданған Гегель философиясының маңызды элементі",
-          "note": null,
-          "options": [
-            {
-              "id": "322-1",
-              "text": "диалектикалық әдіс",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 323,
-          "question": "Математикалық логиканың көмегімен жаратылыстану білімінің құрылымын талдауды ұсынған логикалық позитивизм өкілі",
-          "note": "❓ КҮМӘНДІ Бұл бағдарламамен әсіресе Р. Карнап танымал; Витгенштейн логикалық позитивистерге ықпал еткенімен, үйірменің мүшесі болмаған.",
-          "options": [
-            {
-              "id": "323-1",
-              "text": "Л. Витгенштейн",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 324,
-          "question": "Неокантшылдық Баден мектебі ерекше көңіл бөлді",
-          "note": null,
-          "options": [
-            {
-              "id": "324-1",
-              "text": "гуманитарлық білімнің құндылық аспектілері",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 325,
-          "question": "Неокантшылдықтағы Марбургтік мектебі ерекше көңіл бөлген",
-          "note": null,
-          "options": [
-            {
-              "id": "325-1",
-              "text": "математика",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 326,
-          "question": "Пантеизм дегеніміз",
-          "note": null,
-          "options": [
-            {
-              "id": "326-1",
-              "text": "Құдайдың әлеммен бірігіп кеткендігі туралы ілім",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 327,
-          "question": "Позитивизмнің негізін салушы",
-          "note": null,
-          "options": [
-            {
-              "id": "327-1",
-              "text": "О. Конт",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 328,
-          "question": "«Субстанция – өз өзінің себебі», сондықтан субстанция біреу ғана деп тұжырымдаған ойшыл",
-          "note": null,
-          "options": [
-            {
-              "id": "328-1",
-              "text": "Б.Спиноза",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 329,
-          "question": "Т. Кунның ғылым концепциясындағы ғылыми қызметтің белгілі бір моделін білдіретін термин",
-          "note": null,
-          "options": [
-            {
-              "id": "329-1",
-              "text": "парадигма",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 330,
-          "question": "Т.Кунның пікірінше, жаңа парадигманың пайда болуы ғылымның дамуындағы дәл осы кезеңді білдіреді",
-          "note": null,
-          "options": [
-            {
-              "id": "330-1",
-              "text": "ғылыми революция",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 331,
-          "question": "Табиғаттағы өзін-өзі ұйымдастыру процестерін зерттейтін пәнаралық ғылым саласы",
-          "note": null,
-          "options": [
-            {
-              "id": "331-1",
-              "text": "синергетика",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 332,
-          "question": "Теориялық болжамдарға жататын",
-          "note": "❓ КҮМӘНДІ Сұрақ толық емес, мағынасы түсініксіз.",
-          "options": [
-            {
-              "id": "332-1",
-              "text": "Пифагор теориясы",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 333,
-          "question": "«Тәубеге келу» шығармасының авторы",
-          "note": null,
-          "options": [
-            {
-              "id": "333-1",
-              "text": "Августин Блаженный",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 334,
-          "question": "Ф. Бэкон адам санасын салыстырды",
-          "note": null,
-          "options": [
-            {
-              "id": "334-1",
-              "text": "бұрмаланатын айна арқылы",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 335,
-          "question": "Ф. Бэкон бойынша білімдегі фактілерді жинау жолы",
-          "note": null,
-          "options": [
-            {
-              "id": "335-1",
-              "text": "«құмырсқа жолы»",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 336,
-          "question": "Ф. Бэкон бойынша білімді таза ақылдан алу тәсілі",
-          "note": null,
-          "options": [
-            {
-              "id": "336-1",
-              "text": "«өрмекші жолы»",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 337,
-          "question": "Ф. Бэкон ғылыми танымның ең қиын жолы",
-          "note": null,
-          "options": [
-            {
-              "id": "337-1",
-              "text": "«араның жолы»",
-              "isCorrect": true
-            }
-          ]
+          ],
+          "reviewReason": "Ответ источника спорный: положения теории часто относят к идеализированным, а не к конкретным объектам."
         },
         {
           "id": 338,
@@ -1892,189 +1674,35 @@
             {
               "id": "338-1",
               "text": "К. Поппер",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 339,
-          "question": "Философиядағы «табиғат туралы ғылым» және «рух туралы ғылым» дилеммасы пайда болады",
-          "note": null,
-          "options": [
+              "correct": true,
+              "generated": false
+            },
             {
-              "id": "339-1",
-              "text": "өмір философиясында",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 340,
-          "question": "Философиялық білімнің саласы ретінде ғылым философиясының пайда болған уақыты",
-          "note": "❓ КҮМӘНДІ Ғылым философиясы көбіне XIX ғасырдың ортасынан басталады делінеді (О. Конт); жеке пән ретінде XX ғасырда қалыптасты.",
-          "options": [
+              "id": "338-2",
+              "text": "Т. Кун",
+              "correct": false,
+              "generated": true
+            },
             {
-              "id": "340-1",
-              "text": "ХХ ғасыр",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 341,
-          "question": "Философиялық шығармашылығының «сынға дейінгі» кезеңінде И.Кант, ең алдымен, зерттеген мәселелері",
-          "note": null,
-          "options": [
+              "id": "338-3",
+              "text": "О. Конт",
+              "correct": false,
+              "generated": true
+            },
             {
-              "id": "341-1",
-              "text": "жаратылыстану",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 342,
-          "question": "Философияның таным туралы бөлімінің атауы",
-          "note": null,
-          "options": [
+              "id": "338-4",
+              "text": "Э. Мах",
+              "correct": false,
+              "generated": true
+            },
             {
-              "id": "342-1",
-              "text": "гносеология",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 343,
-          "question": "Шіркеу ықпалынан құтылу процесі",
-          "note": null,
-          "options": [
-            {
-              "id": "343-1",
-              "text": "Секуляризация",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 344,
-          "question": "Шындықтың белгілі бір саласының заңдылықтары мен маңызды байланыстары туралы тұтас түсінік беретін ғылыми білімді ұйымдастырудың ең жоғары формасы",
-          "note": null,
-          "options": [
-            {
-              "id": "344-1",
-              "text": "теория",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 345,
-          "question": "Экспериментальды зерттеу идеясы пайда болды",
-          "note": null,
-          "options": [
-            {
-              "id": "345-1",
-              "text": "Жаңа дәуір мәдениетінде",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 346,
-          "question": "Эмпирикалық талдау мына саламен байланысты",
-          "note": null,
-          "options": [
-            {
-              "id": "346-1",
-              "text": "практикалық қызметпен",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 347,
-          "question": "Эмпирикалық теорияның ғылымилығының критерийі ретінде фальсификацияны енгізген",
-          "note": null,
-          "options": [
-            {
-              "id": "347-1",
-              "text": "К. Поппер",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 348,
-          "question": "Эмпириокритицизмнің өкілі",
-          "note": null,
-          "options": [
-            {
-              "id": "348-1",
-              "text": "Э. Maх",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 349,
-          "question": "Эпистемологиялық анархизм концепциясының авторы",
-          "note": null,
-          "options": [
-            {
-              "id": "349-1",
-              "text": "П. Фейерабенд",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 350,
-          "question": "ХХ ғасыр философиясындағы постпозитивизм философиясының өкілдерінің бірі",
-          "note": null,
-          "options": [
-            {
-              "id": "350-1",
-              "text": "Т. Күн",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 351,
-          "question": "ХХ ғасыр философиясындағы тілді зерттеген философ",
-          "note": null,
-          "options": [
-            {
-              "id": "351-1",
+              "id": "338-5",
               "text": "Л. Витгенштейн",
-              "isCorrect": true
+              "correct": false,
+              "generated": true
             }
-          ]
-        },
-        {
-          "id": 352,
-          "question": "ХХ ғасырда ғылыми теориялардың фальсификациялану принципін ұсынған постпозитивизм өкілі",
-          "note": null,
-          "options": [
-            {
-              "id": "352-1",
-              "text": "К. Поппер",
-              "isCorrect": true
-            }
-          ]
-        },
-        {
-          "id": 353,
-          "question": "ХХ ғасырдың басындағы позитивизм философиясының идеяларын дамытқан бағыт",
-          "note": null,
-          "options": [
-            {
-              "id": "353-1",
-              "text": "эмпириокритицизм",
-              "isCorrect": true
-            }
-          ]
+          ],
+          "reviewReason": "Ответ источника спорный: термин «фаллибилизм» ввёл Ч. Пирс, К. Поппер развил эту идею. Пирс в варианты не добавлен."
         }
       ]
     },

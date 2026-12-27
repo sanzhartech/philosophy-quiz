@@ -1,5 +1,9 @@
-"""DOCX -> questions.js. Usage: python build_questions.py source.docx questions.js"""
+"""DOCX + generated_options.json -> questions.js.
+
+Usage: python build_questions.py source.docx questions.js
+"""
 import json
+import os
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -16,6 +20,19 @@ def paragraphs(path):
                ''.join(t.text or '' for t in p.iter(W + 't')))
 
 
+def add_generated(questions):
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'generated_options.json')
+    with open(path, encoding='utf-8') as f:
+        generated = json.load(f)
+    for q in questions:
+        if len(q['options']) > 1:
+            continue
+        for text in generated['options'][str(q['id'])]:
+            q['options'].append({'id': f"{q['id']}-{len(q['options']) + 1}",
+                                 'text': text, 'correct': False, 'generated': True})
+        q['review'] = generated['review'].get(str(q['id']))
+
+
 def build(path):
     sections, questions, legend = [], [], []
     for style, text in paragraphs(path):
@@ -29,19 +46,23 @@ def build(path):
         if text[:2] in ('○ ', '✔ '):
             q = questions[-1]
             q['options'].append({'id': f"{q['id']}-{len(q['options']) + 1}",
-                                 'text': text[2:], 'isCorrect': text[0] == '✔'})
+                                 'text': text[2:], 'correct': text[0] == '✔', 'generated': False})
         elif text[:1] in ('❌', '❓'):
             questions[-1]['flag'] = 'error' if text[0] == '❌' else 'doubt'
             questions[-1]['note'] = text
         elif m and int(m[1]) == len(questions) + 1:
-            questions.append({'id': int(m[1]), 'section': len(sections), 'text': m[2],
+            questions.append({'id': int(m[1]), 'section': len(sections), 'question': m[2],
+                              'type': None,
                               'flag': None, 'note': None, 'options': []})
         else:
             raise SystemExit(f'Unrecognised paragraph: {text!r}')
     for q in questions:  # rule 3: nothing marked -> the first option is correct
-        if not any(o['isCorrect'] for o in q['options']):
-            q['options'][0]['isCorrect'] = True
+        if not any(o['correct'] for o in q['options']):
+            q['options'][0]['correct'] = True
             q['firstOptionRule'] = True
+    add_generated(questions)
+    for q in questions:
+        q['type'] = 'multiple' if sum(o['correct'] for o in q['options']) > 1 else 'single'
     return {'title': legend[0], 'legend': legend[1:], 'sections': sections, 'questions': questions}
 
 
